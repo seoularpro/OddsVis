@@ -2,15 +2,10 @@
  "season": 2026,
  "week": 12,
  "mode": 0,
- "snapshotIndex": 13,
- "generatedAt": "2026-11-29T10:57:15Z",
+ "snapshotIndex": 14,
+ "generatedAt": "2026-11-29T19:31:37Z",
  "positions": {
   "QB": [
-   {
-    "name": "Joe Burrow",
-    "ev": 21.78,
-    "stale": false
-   },
    {
     "name": "Josh Allen",
     "ev": 21.55,
@@ -22,23 +17,28 @@
     "stale": false
    },
    {
+    "name": "Joe Burrow",
+    "ev": 21.08,
+    "stale": false
+   },
+   {
     "name": "Dak Prescott",
     "ev": 20.72,
     "stale": false
    },
    {
-    "name": "Trevor Lawrence",
-    "ev": 20.36,
+    "name": "Jayden Daniels",
+    "ev": 20.56,
     "stale": false
    },
    {
-    "name": "Jayden Daniels",
-    "ev": 20.23,
+    "name": "Trevor Lawrence",
+    "ev": 20.1,
     "stale": false
    },
    {
     "name": "CJ Stroud",
-    "ev": 19.88,
+    "ev": 19.71,
     "stale": false
    },
    {
@@ -48,12 +48,12 @@
    },
    {
     "name": "Deshaun Watson",
-    "ev": 16.8,
+    "ev": 16.49,
     "stale": false
    },
    {
     "name": "Kirk Cousins",
-    "ev": 16.35,
+    "ev": 16.33,
     "stale": false
    },
    {
@@ -67,28 +67,28 @@
     "stale": false
    },
    {
-    "name": "Tyler Shough",
-    "ev": 16.05,
-    "stale": false
-   },
-   {
     "name": "Patrick Mahomes II",
     "ev": 15.94,
     "stale": false
    },
    {
     "name": "JJ McCarthy",
-    "ev": 15.76,
-    "stale": false
-   },
-   {
-    "name": "Bryce Young",
-    "ev": 15.53,
+    "ev": 15.77,
     "stale": false
    },
    {
     "name": "Baker Mayfield",
-    "ev": 15.53,
+    "ev": 15.65,
+    "stale": false
+   },
+   {
+    "name": "Bryce Young",
+    "ev": 15.6,
+    "stale": false
+   },
+   {
+    "name": "Tyler Shough",
+    "ev": 15.55,
     "stale": false
    },
    {
@@ -98,7 +98,7 @@
    },
    {
     "name": "Anthony Richardson",
-    "ev": 14.16,
+    "ev": 14.27,
     "stale": false
    },
    {
@@ -108,7 +108,12 @@
    },
    {
     "name": "Jacoby Brissett",
-    "ev": 13.96,
+    "ev": 13.97,
+    "stale": false
+   },
+   {
+    "name": "Geno Smith",
+    "ev": 13.95,
     "stale": false
    },
    {
@@ -118,42 +123,32 @@
    },
    {
     "name": "Sam Darnold",
-    "ev": 13.77,
-    "stale": false
-   },
-   {
-    "name": "Geno Smith",
-    "ev": 13.71,
+    "ev": 13.63,
     "stale": false
    },
    {
     "name": "Cam Ward",
-    "ev": 13.3,
+    "ev": 13.09,
     "stale": false
    },
    {
     "name": "Tommy DeVito",
-    "ev": 13.18,
+    "ev": 12.98,
     "stale": false
    },
    {
     "name": "Mac Jones",
-    "ev": 12.85,
+    "ev": 12.77,
     "stale": false
    },
    {
     "name": "Fernando Mendoza",
-    "ev": 12.56,
+    "ev": 12.16,
     "stale": false
    },
    {
     "name": "Josh Johnson",
-    "ev": 12.02,
-    "stale": false
-   },
-   {
-    "name": "Michael Penix",
-    "ev": 11.44,
+    "ev": 11.97,
     "stale": false
    },
    {
@@ -162,18 +157,23 @@
     "stale": false
    },
    {
+    "name": "Michael Penix",
+    "ev": 10.98,
+    "stale": false
+   },
+   {
     "name": "Kyle McCord",
-    "ev": 10.72,
+    "ev": 10.43,
+    "stale": false
+   },
+   {
+    "name": "DJ Uiagalelei",
+    "ev": 9.87,
     "stale": false
    },
    {
     "name": "Mason Rudolph",
     "ev": 9.63,
-    "stale": false
-   },
-   {
-    "name": "DJ Uiagalelei",
-    "ev": 9.6,
     "stale": false
    }
   ],
@@ -195,32 +195,27 @@
    },
    {
     "name": "Bucky Irving",
-    "ev": 15.96,
+    "ev": 15.94,
     "stale": false
    },
    {
     "name": "Bijan Robinson",
-    "ev": 15.78,
-    "stale": false
-   },
-   {
-    "name": "Christian McCaffrey",
-    "ev": 15.77,
+    "ev": 15.87,
     "stale": false
    },
    {
     "name": "Cam Skattebo",
-    "ev": 15.05,
+    "ev": 15.45,
+    "stale": false
+   },
+   {
+    "name": "Christian McCaffrey",
+    "ev": 15.4,
     "stale": false
    },
    {
     "name": "Javonte Williams",
     "ev": 14.95,
-    "stale": false
-   },
-   {
-    "name": "Chris Rodriguez",
-    "ev": 14.54,
     "stale": false
    },
    {
@@ -234,8 +229,13 @@
     "stale": false
    },
    {
+    "name": "Chris Rodriguez",
+    "ev": 14.21,
+    "stale": false
+   },
+   {
     "name": "Jonathan Taylor",
-    "ev": 13.72,
+    "ev": 13.71,
     "stale": false
    },
    {
@@ -245,17 +245,17 @@
    },
    {
     "name": "Breece Hall",
-    "ev": 13.36,
+    "ev": 13.37,
     "stale": false
    },
    {
     "name": "Chase Brown",
-    "ev": 12.96,
+    "ev": 13.03,
     "stale": false
    },
    {
     "name": "Ollie Gordon II",
-    "ev": 12.92,
+    "ev": 12.74,
     "stale": false
    },
    {
@@ -265,7 +265,7 @@
    },
    {
     "name": "Derrick Henry",
-    "ev": 12.48,
+    "ev": 12.51,
     "stale": false
    },
    {
@@ -275,7 +275,7 @@
    },
    {
     "name": "Tony Pollard",
-    "ev": 12.06,
+    "ev": 11.95,
     "stale": false
    },
    {
@@ -284,13 +284,13 @@
     "stale": false
    },
    {
-    "name": "Blake Corum",
-    "ev": 11.68,
+    "name": "Ashton Jeanty",
+    "ev": 11.75,
     "stale": false
    },
    {
-    "name": "Ashton Jeanty",
-    "ev": 11.65,
+    "name": "Blake Corum",
+    "ev": 11.68,
     "stale": false
    },
    {
@@ -299,53 +299,53 @@
     "stale": false
    },
    {
-    "name": "Quinshon Judkins",
+    "name": "Rhamondre Stevenson",
     "ev": 11.24,
     "stale": false
    },
    {
-    "name": "Rhamondre Stevenson",
-    "ev": 11.21,
+    "name": "Quinshon Judkins",
+    "ev": 11.12,
     "stale": false
    },
    {
     "name": "Omarion Hampton",
-    "ev": 10.71,
-    "stale": false
-   },
-   {
-    "name": "Zach Charbonnet",
-    "ev": 10.47,
+    "ev": 10.75,
     "stale": false
    },
    {
     "name": "David Montgomery",
-    "ev": 9.85,
+    "ev": 9.86,
+    "stale": false
+   },
+   {
+    "name": "Zach Charbonnet",
+    "ev": 9.84,
     "stale": false
    },
    {
     "name": "Jacory Croskey-Merritt",
-    "ev": 9.53,
+    "ev": 9.8,
     "stale": false
    },
    {
     "name": "Travis Etienne",
-    "ev": 9.44,
+    "ev": 8.87,
     "stale": false
    },
    {
     "name": "Jordan Mason",
-    "ev": 8.61,
-    "stale": false
-   },
-   {
-    "name": "Braelon Allen",
-    "ev": 7.79,
+    "ev": 8.55,
     "stale": false
    },
    {
     "name": "Aaron Jones",
-    "ev": 7.78,
+    "ev": 7.72,
+    "stale": false
+   },
+   {
+    "name": "Braelon Allen",
+    "ev": 7.68,
     "stale": false
    },
    {
@@ -354,33 +354,38 @@
     "stale": false
    },
    {
-    "name": "Samaje Perine",
-    "ev": 6.99,
+    "name": "Dylan Sampson",
+    "ev": 7.01,
     "stale": false
    },
    {
-    "name": "Dylan Sampson",
-    "ev": 6.83,
+    "name": "Samaje Perine",
+    "ev": 6.85,
     "stale": false
    },
    {
     "name": "Kenny Gainwell",
-    "ev": 6.7,
+    "ev": 6.71,
     "stale": false
    },
    {
     "name": "Woody Marks",
-    "ev": 6.64,
-    "stale": false
-   },
-   {
-    "name": "Bam Knight",
-    "ev": 6.31,
+    "ev": 6.48,
     "stale": false
    },
    {
     "name": "Tyler Allgeier",
-    "ev": 6.31,
+    "ev": 6.37,
+    "stale": false
+   },
+   {
+    "name": "Justice Hill",
+    "ev": 6.26,
+    "stale": false
+   },
+   {
+    "name": "Bam Knight",
+    "ev": 6.24,
     "stale": false
    },
    {
@@ -389,13 +394,8 @@
     "stale": false
    },
    {
-    "name": "Justice Hill",
-    "ev": 6.14,
-    "stale": false
-   },
-   {
     "name": "Jadarian Price",
-    "ev": 5.98,
+    "ev": 5.85,
     "stale": false
    },
    {
@@ -404,30 +404,30 @@
     "stale": false
    },
    {
-    "name": "Austin Ekeler",
-    "ev": 5.32,
+    "name": "Kimani Vidal",
+    "ev": 5.25,
     "stale": false
    },
    {
-    "name": "Kimani Vidal",
-    "ev": 5.31,
+    "name": "Austin Ekeler",
+    "ev": 5.23,
     "stale": false
    }
   ],
   "WR": [
+   {
+    "name": "Ja'Marr Chase",
+    "ev": 18.83,
+    "stale": false
+   },
    {
     "name": "CeeDee Lamb",
     "ev": 17.7,
     "stale": false
    },
    {
-    "name": "Ja'Marr Chase",
-    "ev": 17.51,
-    "stale": false
-   },
-   {
     "name": "Jaxon Smith-Njigba",
-    "ev": 16.78,
+    "ev": 16.91,
     "stale": false
    },
    {
@@ -437,7 +437,7 @@
    },
    {
     "name": "Justin Jefferson",
-    "ev": 15.52,
+    "ev": 16.37,
     "stale": false
    },
    {
@@ -457,7 +457,12 @@
    },
    {
     "name": "Jakobi Meyers",
-    "ev": 12.55,
+    "ev": 12.59,
+    "stale": false
+   },
+   {
+    "name": "Malik Nabers",
+    "ev": 12.38,
     "stale": false
    },
    {
@@ -471,18 +476,8 @@
     "stale": false
    },
    {
-    "name": "Malik Nabers",
-    "ev": 12.24,
-    "stale": false
-   },
-   {
-    "name": "Tee Higgins",
-    "ev": 12.22,
-    "stale": false
-   },
-   {
-    "name": "Drake London",
-    "ev": 12.15,
+    "name": "Nico Collins",
+    "ev": 12.05,
     "stale": false
    },
    {
@@ -491,28 +486,23 @@
     "stale": false
    },
    {
-    "name": "Nico Collins",
-    "ev": 11.95,
-    "stale": false
-   },
-   {
-    "name": "Chris Olave",
+    "name": "Drake London",
     "ev": 11.64,
     "stale": false
    },
    {
     "name": "Garrett Wilson",
-    "ev": 10.92,
+    "ev": 11.1,
+    "stale": false
+   },
+   {
+    "name": "Chris Olave",
+    "ev": 10.95,
     "stale": false
    },
    {
     "name": "Tetairoa McMillan",
-    "ev": 10.36,
-    "stale": false
-   },
-   {
-    "name": "KC Concepcion",
-    "ev": 10.32,
+    "ev": 10.49,
     "stale": false
    },
    {
@@ -521,18 +511,18 @@
     "stale": false
    },
    {
+    "name": "Carnell Tate",
+    "ev": 9.83,
+    "stale": false
+   },
+   {
     "name": "Parker Washington",
     "ev": 9.76,
     "stale": true
    },
    {
-    "name": "Carnell Tate",
-    "ev": 9.37,
-    "stale": false
-   },
-   {
-    "name": "Stefon Diggs",
-    "ev": 9.29,
+    "name": "KC Concepcion",
+    "ev": 9.48,
     "stale": false
    },
    {
@@ -541,8 +531,18 @@
     "stale": false
    },
    {
+    "name": "Stefon Diggs",
+    "ev": 9.26,
+    "stale": false
+   },
+   {
+    "name": "Tee Higgins",
+    "ev": 8.96,
+    "stale": true
+   },
+   {
     "name": "Mike Evans",
-    "ev": 8.94,
+    "ev": 8.89,
     "stale": false
    },
    {
@@ -551,8 +551,13 @@
     "stale": false
    },
    {
-    "name": "Jordyn Tyson",
-    "ev": 8.55,
+    "name": "Jahan Dotson",
+    "ev": 8.6,
+    "stale": true
+   },
+   {
+    "name": "Antonio Williams",
+    "ev": 8.51,
     "stale": false
    },
    {
@@ -561,18 +566,18 @@
     "stale": false
    },
    {
-    "name": "Antonio Williams",
-    "ev": 8.44,
-    "stale": false
-   },
-   {
     "name": "Josh Cameron",
-    "ev": 8.43,
+    "ev": 8.42,
     "stale": false
    },
    {
-    "name": "Jahan Dotson",
+    "name": "Jordyn Tyson",
     "ev": 8.41,
+    "stale": false
+   },
+   {
+    "name": "Emeka Egbuka",
+    "ev": 8.32,
     "stale": false
    },
    {
@@ -582,17 +587,7 @@
    },
    {
     "name": "Jalen Coker",
-    "ev": 8.09,
-    "stale": false
-   },
-   {
-    "name": "Emeka Egbuka",
     "ev": 8.04,
-    "stale": false
-   },
-   {
-    "name": "Caleb Douglas",
-    "ev": 7.99,
     "stale": false
    },
    {
@@ -601,13 +596,18 @@
     "stale": false
    },
    {
+    "name": "Caleb Douglas",
+    "ev": 7.59,
+    "stale": false
+   },
+   {
     "name": "Adonai Mitchell",
-    "ev": 7.25,
+    "ev": 7.29,
     "stale": false
    },
    {
     "name": "Tank Dell",
-    "ev": 6.93,
+    "ev": 6.94,
     "stale": false
    },
    {
@@ -621,18 +621,18 @@
     "stale": false
    },
    {
-    "name": "Ladd McConkey",
-    "ev": 6.6,
+    "name": "Xavier Hutchinson",
+    "ev": 6.68,
     "stale": false
    },
    {
-    "name": "Xavier Hutchinson",
-    "ev": 6.58,
+    "name": "Ladd McConkey",
+    "ev": 6.63,
     "stale": false
    },
    {
     "name": "Brian Thomas",
-    "ev": 6.43,
+    "ev": 6.28,
     "stale": false
    },
    {
@@ -651,18 +651,28 @@
     "stale": false
    },
    {
-    "name": "Chimere Dike",
+    "name": "Jerry Jeudy",
     "ev": 5.88,
     "stale": false
    },
    {
+    "name": "Mack Hollins",
+    "ev": 5.75,
+    "stale": false
+   },
+   {
+    "name": "Dohnte Meyers",
+    "ev": 5.72,
+    "stale": false
+   },
+   {
     "name": "Malik Washington",
-    "ev": 5.85,
+    "ev": 5.68,
     "stale": false
    },
    {
     "name": "Deebo Samuel",
-    "ev": 5.73,
+    "ev": 5.66,
     "stale": false
    },
    {
@@ -671,17 +681,22 @@
     "stale": true
    },
    {
+    "name": "Jack Bech",
+    "ev": 5.57,
+    "stale": false
+   },
+   {
+    "name": "Rashod Bateman",
+    "ev": 5.55,
+    "stale": false
+   },
+   {
     "name": "Courtland Sutton",
     "ev": 5.49,
     "stale": false
    },
    {
-    "name": "Rashod Bateman",
-    "ev": 5.46,
-    "stale": false
-   },
-   {
-    "name": "Tre Tucker",
+    "name": "Malachi Fields",
     "ev": 5.45,
     "stale": false
    },
@@ -691,18 +706,13 @@
     "stale": false
    },
    {
-    "name": "Marvin Harrison",
-    "ev": 5.4,
+    "name": "Chimere Dike",
+    "ev": 5.44,
     "stale": false
    },
    {
-    "name": "Mack Hollins",
-    "ev": 5.4,
-    "stale": false
-   },
-   {
-    "name": "Malachi Fields",
-    "ev": 5.4,
+    "name": "Tre Tucker",
+    "ev": 5.37,
     "stale": false
    },
    {
@@ -716,30 +726,45 @@
     "stale": false
    },
    {
-    "name": "Keenan Allen",
-    "ev": 5.11,
+    "name": "Marvin Harrison",
+    "ev": 5.32,
     "stale": false
    },
    {
-    "name": "Devaughn Vele",
-    "ev": 5.07,
-    "stale": false
-   },
-   {
-    "name": "Treylon Burks",
-    "ev": 5.06,
+    "name": "Elic Ayomanor",
+    "ev": 5.3,
     "stale": false
    },
    {
     "name": "DeMario Douglas",
+    "ev": 5.19,
+    "stale": false
+   },
+   {
+    "name": "Keenan Allen",
+    "ev": 5.04,
+    "stale": false
+   },
+   {
+    "name": "Jauan Jennings",
+    "ev": 5.04,
+    "stale": false
+   },
+   {
+    "name": "Treylon Burks",
     "ev": 5.03,
+    "stale": false
+   },
+   {
+    "name": "Harrison Wallace III",
+    "ev": 5.02,
     "stale": false
    }
   ],
   "TE": [
    {
     "name": "Trey McBride",
-    "ev": 11.94,
+    "ev": 12.21,
     "stale": false
    },
    {
@@ -749,7 +774,7 @@
    },
    {
     "name": "Harold Fannin",
-    "ev": 10.1,
+    "ev": 9.97,
     "stale": false
    },
    {
@@ -758,23 +783,23 @@
     "stale": false
    },
    {
+    "name": "Brock Bowers",
+    "ev": 9.74,
+    "stale": false
+   },
+   {
+    "name": "TJ Hockenson",
+    "ev": 9.53,
+    "stale": false
+   },
+   {
     "name": "Sam LaPorta",
     "ev": 9.49,
     "stale": false
    },
    {
-    "name": "TJ Hockenson",
-    "ev": 9.39,
-    "stale": false
-   },
-   {
-    "name": "Brock Bowers",
-    "ev": 9.23,
-    "stale": false
-   },
-   {
     "name": "George Kittle",
-    "ev": 8.53,
+    "ev": 8.5,
     "stale": false
    },
    {
@@ -784,12 +809,17 @@
    },
    {
     "name": "Brenton Strange",
-    "ev": 8.24,
+    "ev": 8.19,
+    "stale": false
+   },
+   {
+    "name": "Mike Gesicki",
+    "ev": 8.18,
     "stale": false
    },
    {
     "name": "Chig Okonkwo",
-    "ev": 7.77,
+    "ev": 7.72,
     "stale": false
    },
    {
@@ -803,6 +833,11 @@
     "stale": false
    },
    {
+    "name": "Tyler Warren",
+    "ev": 6.35,
+    "stale": false
+   },
+   {
     "name": "Dallas Goedert",
     "ev": 6.32,
     "stale": false
@@ -813,28 +848,23 @@
     "stale": false
    },
    {
-    "name": "Tyler Warren",
-    "ev": 6.15,
-    "stale": false
-   },
-   {
     "name": "Kyle Pitts",
-    "ev": 6.11,
-    "stale": false
-   },
-   {
-    "name": "Mike Gesicki",
-    "ev": 6.11,
+    "ev": 5.72,
     "stale": false
    },
    {
     "name": "Dalton Schultz",
-    "ev": 5.8,
+    "ev": 5.55,
+    "stale": false
+   },
+   {
+    "name": "Darren Waller",
+    "ev": 5.5,
     "stale": false
    },
    {
     "name": "Michael Mayer",
-    "ev": 5.7,
+    "ev": 5.48,
     "stale": false
    },
    {
@@ -843,28 +873,13 @@
     "stale": false
    },
    {
-    "name": "Darren Waller",
-    "ev": 5.37,
-    "stale": false
-   },
-   {
-    "name": "AJ Barner",
-    "ev": 5.14,
+    "name": "Mark Andrews",
+    "ev": 5.17,
     "stale": false
    },
    {
     "name": "Hunter Henry",
-    "ev": 5.13,
-    "stale": false
-   },
-   {
-    "name": "Greg Dulcich",
-    "ev": 5.08,
-    "stale": false
-   },
-   {
-    "name": "Mark Andrews",
-    "ev": 5.07,
+    "ev": 5.15,
     "stale": false
    }
   ]
