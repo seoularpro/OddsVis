@@ -202,23 +202,62 @@ function isGarbledPrice(playerOdds, key) {
   return false;
 }
 
+// Thin markets. When a player's status turns uncertain (an injury, an MRI)
+// the mainstream books pull his props and the consensus is left to one or
+// two fringe books that shade both sides instead of moving the line: Michael
+// Penix Jr.'s 1.5 pass TDs went to -234 over / -134 under after a Friday
+// back injury, from two books where every other QB had 14+. The price looks
+// plausible on its own; the giveaway is an over and under that add up far
+// past the usual vig. Healthy props sit near UNIVERSAL_VIG (across the 2026
+// snapshots the median is 1.065, the 99th percentile 1.09).
+//
+// Unlike a garbled price, a thin one isn't dropped outright: it's replaced
+// by an earlier healthy price this week when there is one (the carry's, or
+// the first file's once the carry has picked up the thin price too), and the
+// player is flagged stale, since the real market is gone from the latest
+// odds. Otherwise it's used as before, so a backup who only ever drew a thin
+// market keeps his projection. See projectionsFromFiles. Needs both sides on
+// the same line, so /offers-only entries are never thin.
+const MAX_OVERROUND = 1.12;
+
+function isThinMarket(playerOdds) {
+  const over = playerOdds.over || {};
+  const under = playerOdds.under || {};
+  const overOdds = Number(over.consensus_odds);
+  const underOdds = Number(under.consensus_odds);
+  return (
+    over.consensus_line != null &&
+    under.consensus_line != null &&
+    Number(under.consensus_line) === Number(over.consensus_line) &&
+    Number.isFinite(overOdds) &&
+    overOdds !== 0 &&
+    Number.isFinite(underOdds) &&
+    underOdds !== 0 &&
+    impliedProb(overOdds) + impliedProb(underOdds) > MAX_OVERROUND
+  );
+}
+
 /**
  * @returns {{ anyTD: Map, rushYds: Map, recYds: Map, recs: Map, passTD: Map,
  *   passYds: Map, ints: Map, adjusted: Map<string, string[]>,
- *   seenIn: Object<string, Map<string, number>> }}
+ *   seenIn: Object<string, Map<string, number>>,
+ *   garbled: Object<string, Set<string>>, thin: Object<string, Map> }}
  *   Every prop map is player name -> fantasy points contributed by that prop.
  *   `seenIn[prop]` is player name -> index of the snapshot the value came
- *   from (only present for carry files, via `carry_index`).
+ *   from (only present for carry files, via `carry_index`). Garbled prices
+ *   are left out (names in `garbled[prop]`); thin-market prices are kept
+ *   apart in `thin[prop]` (see isThinMarket).
  */
 export function parseSnapshot(
   data,
   { receptionMultiplier, passTdPoints, playerToPosition }
 ) {
-  const snap = { adjusted: new Map(), seenIn: {}, garbled: {} };
+  const snap = { adjusted: new Map(), seenIn: {}, garbled: {}, thin: {} };
   PROP_KEYS.forEach((k) => {
     snap[k] = new Map();
     snap.seenIn[k] = new Map();
     snap.garbled[k] = new Set();
+    snap.thin[k] = new Map();
   });
   if (!data || !Array.isArray(data.props)) return snap;
 
@@ -309,6 +348,7 @@ export function parseSnapshot(
         snap.garbled[key].add(name);
         continue;
       }
+      const thin = isThinMarket(playerOdds);
 
       let value;
       if (key === "anyTD") {
@@ -318,12 +358,14 @@ export function parseSnapshot(
           playerOdds.over.consensus_line,
           playerOdds.over.consensus_odds
         );
-        flagAdjusted(
-          name,
-          PROPS[key].label,
-          playerOdds.over.consensus_line,
-          implied
-        );
+        if (!thin) {
+          flagAdjusted(
+            name,
+            PROPS[key].label,
+            playerOdds.over.consensus_line,
+            implied
+          );
+        }
         value = implied / (key === "passYds" ? 25 : 10);
       } else if (key === "recs") {
         value = impliedCount(playerOdds) * receptionMultiplier;
@@ -331,6 +373,10 @@ export function parseSnapshot(
         value = impliedCount(playerOdds) * passTdPoints;
       } else if (key === "ints") {
         value = impliedCount(playerOdds) * -2;
+      }
+      if (thin) {
+        snap.thin[key].set(name, value);
+        continue;
       }
       snap[key].set(name, value);
       if (Number.isInteger(playerOdds.carry_index)) {
@@ -442,18 +488,32 @@ export function projectionsFromFiles(
 
   // Current value per prop: the last file, falling back to the base for
   // props that dropped out, and to the first file for props whose price was
-  // garbled everywhere since (the carry repeats the last file's garbled
-  // price). Δ per prop: last - first when both exist.
+  // garbled or thin everywhere since (the carry repeats the last file's
+  // price). A thin-market price is the last resort, used only when the week
+  // has no healthy price for the prop (`fromThin`). Δ per prop: last - first
+  // when both exist.
   const current = {};
   const change = {};
+  const fromThin = {};
   for (const key of PROP_KEYS) {
     current[key] = new Map([...firstSnap[key], ...baseSnap[key]]);
     change[key] = new Map();
+    fromThin[key] = new Set();
     lastSnap[key].forEach((value, name) => {
       current[key].set(name, value);
       if (!singleFile && firstSnap[key].has(name)) {
         change[key].set(name, value - firstSnap[key].get(name));
       }
+    });
+    const thinPrices = new Map([
+      ...firstSnap.thin[key],
+      ...baseSnap.thin[key],
+      ...lastSnap.thin[key],
+    ]);
+    thinPrices.forEach((value, name) => {
+      if (current[key].has(name)) return;
+      current[key].set(name, value);
+      fromThin[key].add(name);
     });
   }
 
@@ -509,10 +569,16 @@ export function projectionsFromFiles(
       return false;
     }
     // Complete with carried values but not in the latest snapshot. A prop
-    // the latest snapshot did post, just at a garbled price, isn't flagged.
-    const missingLatest = missingProps(name, lastSnap, pos).filter(
-      (label) => !lastSnap.garbled[PROP_KEY_BY_LABEL[label]].has(name)
-    );
+    // the latest snapshot did post, just at a garbled price, isn't flagged,
+    // nor is one it posted in a thin market when no healthy price exists to
+    // replace it (that thin price is what the projection uses). A thin price
+    // that was replaced by an earlier healthy one is flagged.
+    const missingLatest = missingProps(name, lastSnap, pos).filter((label) => {
+      const key = PROP_KEY_BY_LABEL[label];
+      if (lastSnap.garbled[key].has(name)) return false;
+      if (lastSnap.thin[key].has(name) && fromThin[key].has(name)) return false;
+      return true;
+    });
     if (missingLatest.length > 0) staleProps.set(name, missingLatest);
     return true;
   });

@@ -423,3 +423,61 @@ describe("count props and anytime TD", () => {
     expect(lamar.missingLatest).toEqual([]);
   });
 });
+
+describe("thin markets", () => {
+  // A /props entry priced on both sides.
+  const twoSided = (market_id, name, position, line, overOdds, underOdds) => ({
+    market_id,
+    participant: { name, player: { position } },
+    over: { consensus_line: line, consensus_odds: overOdds },
+    under: { consensus_line: line, consensus_odds: underOdds },
+  });
+  const qb = (name, { passTD = [-120, -105], ints = [-125, -105] } = {}) => [
+    prop(78, name, "QB", 0.5, 800),
+    twoSided(107, name, "QB", 10.5, -114, -114),
+    twoSided(102, name, "QB", 1.5, ...passTD),
+    twoSided(103, name, "QB", 230.5, -114, -114),
+    twoSided(101, name, "QB", 0.5, ...ints),
+  ];
+  const run = (files) =>
+    new Map(projectionsFromFiles(files, { pos: 0, mode: 0, year: 2026 }).finalList);
+
+  it("replaces a thin-market price with the week's earlier healthy one", () => {
+    // 2026 week 13: after a Friday back injury the mainstream books pulled
+    // Michael Penix Jr.'s props. Two fringe books left 1.5 pass TDs at -234
+    // over / -134 under (overround 1.27), which read as 2.25 TDs and put him
+    // second among QBs.
+    const first = { props: qb("Penix") };
+    const thin = { props: qb("Penix", { passTD: [-234, -134], ints: [-117, -150] }) };
+    const carry = { last_index: 8, props: withIndex(thin.props, 8), offers: [] };
+    const penix = run({ first, last: thin, carry, lastIndex: 8 }).get("Penix");
+    const clean = run({ first, last: null, carry: null, lastIndex: 0 }).get("Penix");
+    expect(penix.ev).toBeCloseTo(clean.ev, 6);
+    // flagged: the real market for those props is gone from the latest odds
+    expect(penix.stale).toBe(true);
+    expect(penix.missingLatest).toEqual(["PassTDs", "Ints"]);
+  });
+
+  it("keeps a thin price when the week never had a healthy one", () => {
+    // A backup who only ever drew a thin market keeps his projection, read
+    // from the over price as before, and isn't flagged.
+    const thinOnly = { props: qb("Backup", { passTD: [194, -700] }) };
+    const backup = run({ first: thinOnly, last: thinOnly, carry: null, lastIndex: 1 }).get("Backup");
+    // same over price, healthy under (overround ~1.04)
+    const twin = { props: qb("Twin", { passTD: [194, -230] }) };
+    const healthy = run({ first: twin, last: twin, carry: null, lastIndex: 1 }).get("Twin");
+    expect(backup).toBeDefined();
+    expect(backup.ev).toBeCloseTo(healthy.ev, 6);
+    expect(backup.stale).toBe(false);
+  });
+
+  it("leaves wide but two-sided prices alone", () => {
+    // -125 / -118 adds up to ~1.10: a real market with extra vig.
+    const first = { props: qb("Wide") };
+    const last = { props: qb("Wide", { passTD: [-125, -118] }) };
+    const wide = run({ first, last, carry: null, lastIndex: 1 }).get("Wide");
+    const direct = run({ first: last, last: null, carry: null, lastIndex: 0 }).get("Wide");
+    expect(wide.ev).toBeCloseTo(direct.ev, 6);
+    expect(wide.stale).toBe(false);
+  });
+});
