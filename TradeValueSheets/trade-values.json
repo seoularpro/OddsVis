@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T08:12:29Z",
+ "generatedAt": "2026-12-15T05:34:38Z",
  "baseline": {
   "label": "Half PPR, 10-team",
   "source": "the live Trade Values Google Sheet",
@@ -11,7 +11,7 @@
  "reseed": {
   "week": 14,
   "season": 2026,
-  "snapshotIndex": 16,
+  "snapshotIndex": 17,
   "previousWeek": 13,
   "weight": 0.45,
   "rankShare": 0.7,
@@ -586,7 +586,7 @@
      ""
     ],
     [
-     22,
+     21,
      "Breece Hall",
      "",
      "",
@@ -609,17 +609,17 @@
      21,
      "",
      "",
-     "Ladd McConkey",
+     "Christian Watson",
      "",
      "",
      "",
      ""
     ],
     [
-     20,
+     21,
      "",
      "",
-     "Christian Watson",
+     "Ladd McConkey",
      "",
      "",
      "",
@@ -676,7 +676,7 @@
      ""
     ],
     [
-     19,
+     18,
      "",
      "",
      "Matthew Golden",
@@ -1249,7 +1249,7 @@
      "value": 52,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -1321,7 +1321,7 @@
      "value": 43,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -1402,7 +1402,7 @@
      "value": 32,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -1528,7 +1528,7 @@
      "value": 25,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -1588,8 +1588,8 @@
     {
      "name": "Breece Hall",
      "pos": "RB",
-     "value": 22,
-     "baselineValue": 24,
+     "value": 21,
+     "baselineValue": 23,
      "sheetValue": 37,
      "projection": 10.41,
      "projectionWeek": 14
@@ -1604,21 +1604,21 @@
      "projectionWeek": 14
     },
     {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "value": 21,
+     "baselineValue": 24,
+     "sheetValue": 12,
+     "projection": 13.71,
+     "projectionWeek": 14
+    },
+    {
      "name": "Ladd McConkey",
      "pos": "WR",
      "value": 21,
      "baselineValue": 23,
      "sheetValue": 23,
      "projection": 11.29,
-     "projectionWeek": 14
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 20,
-     "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -1669,10 +1669,10 @@
     {
      "name": "Matthew Golden",
      "pos": "WR",
-     "value": 19,
-     "baselineValue": 21,
+     "value": 18,
+     "baselineValue": 20,
      "sheetValue": 5,
-     "projection": 13.88,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -1825,7 +1825,7 @@
      "value": 11,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -1852,7 +1852,7 @@
      "value": 10,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -1969,7 +1969,7 @@
      "value": 8,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -2050,7 +2050,7 @@
      "value": 7,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -2595,19 +2595,19 @@
     ],
     [
      20,
-     "Breece Hall",
      "",
      "",
+     "Ladd McConkey",
      "",
      "",
      "",
      ""
     ],
     [
-     20,
+     19,
+     "Breece Hall",
      "",
      "",
-     "Ladd McConkey",
      "",
      "",
      "",
@@ -2624,7 +2624,7 @@
      ""
     ],
     [
-     18,
+     19,
      "",
      "",
      "Christian Watson",
@@ -2684,7 +2684,7 @@
      ""
     ],
     [
-     17,
+     16,
      "",
      "",
      "Matthew Golden",
@@ -3257,7 +3257,7 @@
      "value": 54,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -3329,7 +3329,7 @@
      "value": 44,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -3419,7 +3419,7 @@
      "value": 31,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -3536,7 +3536,7 @@
      "value": 23,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -3594,21 +3594,21 @@
      "projectionWeek": 14
     },
     {
-     "name": "Breece Hall",
-     "pos": "RB",
-     "value": 20,
-     "baselineValue": 24,
-     "sheetValue": 37,
-     "projection": 10.41,
-     "projectionWeek": 14
-    },
-    {
      "name": "Ladd McConkey",
      "pos": "WR",
      "value": 20,
      "baselineValue": 23,
      "sheetValue": 23,
      "projection": 11.29,
+     "projectionWeek": 14
+    },
+    {
+     "name": "Breece Hall",
+     "pos": "RB",
+     "value": 19,
+     "baselineValue": 23,
+     "sheetValue": 37,
+     "projection": 10.41,
      "projectionWeek": 14
     },
     {
@@ -3623,10 +3623,10 @@
     {
      "name": "Christian Watson",
      "pos": "WR",
-     "value": 18,
-     "baselineValue": 23,
+     "value": 19,
+     "baselineValue": 24,
      "sheetValue": 12,
-     "projection": 13.7,
+     "projection": 13.71,
      "projectionWeek": 14
     },
     {
@@ -3677,10 +3677,10 @@
     {
      "name": "Matthew Golden",
      "pos": "WR",
-     "value": 17,
-     "baselineValue": 21,
+     "value": 16,
+     "baselineValue": 20,
      "sheetValue": 5,
-     "projection": 13.88,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -3833,7 +3833,7 @@
      "value": 9,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -3860,7 +3860,7 @@
      "value": 8,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -3977,7 +3977,7 @@
      "value": 6,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -4076,7 +4076,7 @@
      "value": 5,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -4602,7 +4602,7 @@
      ""
     ],
     [
-     18,
+     17,
      "Breece Hall",
      "",
      "",
@@ -4625,17 +4625,17 @@
      17,
      "",
      "",
-     "Ladd McConkey",
+     "Christian Watson",
      "",
      "",
      "",
      ""
     ],
     [
-     16,
+     17,
      "",
      "",
-     "Christian Watson",
+     "Ladd McConkey",
      "",
      "",
      "",
@@ -5265,7 +5265,7 @@
      "value": 56,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -5337,7 +5337,7 @@
      "value": 44,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -5427,7 +5427,7 @@
      "value": 29,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -5544,7 +5544,7 @@
      "value": 21,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -5604,8 +5604,8 @@
     {
      "name": "Breece Hall",
      "pos": "RB",
-     "value": 18,
-     "baselineValue": 24,
+     "value": 17,
+     "baselineValue": 23,
      "sheetValue": 37,
      "projection": 10.41,
      "projectionWeek": 14
@@ -5620,21 +5620,21 @@
      "projectionWeek": 14
     },
     {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "value": 17,
+     "baselineValue": 24,
+     "sheetValue": 12,
+     "projection": 13.71,
+     "projectionWeek": 14
+    },
+    {
      "name": "Ladd McConkey",
      "pos": "WR",
      "value": 17,
      "baselineValue": 23,
      "sheetValue": 23,
      "projection": 11.29,
-     "projectionWeek": 14
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 16,
-     "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -5686,9 +5686,9 @@
      "name": "Matthew Golden",
      "pos": "WR",
      "value": 14,
-     "baselineValue": 21,
+     "baselineValue": 20,
      "sheetValue": 5,
-     "projection": 13.88,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -5841,7 +5841,7 @@
      "value": 7,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -5868,7 +5868,7 @@
      "value": 6,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -5967,7 +5967,7 @@
      "value": 5,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -6066,7 +6066,7 @@
      "value": 4,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -6591,6 +6591,16 @@
     ],
     [
      23,
+     "",
+     "",
+     "Christian Watson",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     22,
      "Breece Hall",
      "",
      "",
@@ -6614,16 +6624,6 @@
      "",
      "",
      "Ladd McConkey",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     22,
-     "",
-     "",
-     "Christian Watson",
      "",
      "",
      "",
@@ -6670,7 +6670,7 @@
      ""
     ],
     [
-     20,
+     19,
      "",
      "",
      "Matthew Golden",
@@ -7318,7 +7318,7 @@
      "value": 50,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -7354,7 +7354,7 @@
      "value": 41,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -7444,7 +7444,7 @@
      "value": 29,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -7592,10 +7592,19 @@
      "projectionWeek": null
     },
     {
-     "name": "Breece Hall",
-     "pos": "RB",
+     "name": "Christian Watson",
+     "pos": "WR",
      "value": 23,
      "baselineValue": 24,
+     "sheetValue": 12,
+     "projection": 13.71,
+     "projectionWeek": 14
+    },
+    {
+     "name": "Breece Hall",
+     "pos": "RB",
+     "value": 22,
+     "baselineValue": 23,
      "sheetValue": 37,
      "projection": 10.41,
      "projectionWeek": 14
@@ -7606,7 +7615,7 @@
      "value": 22,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -7616,15 +7625,6 @@
      "baselineValue": 23,
      "sheetValue": 23,
      "projection": 11.29,
-     "projectionWeek": 14
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 22,
-     "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -7666,10 +7666,10 @@
     {
      "name": "Matthew Golden",
      "pos": "WR",
-     "value": 20,
-     "baselineValue": 21,
+     "value": 19,
+     "baselineValue": 20,
      "sheetValue": 5,
-     "projection": 13.88,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -7813,7 +7813,7 @@
      "value": 12,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -7849,7 +7849,7 @@
      "value": 12,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -7912,7 +7912,7 @@
      "value": 9,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -8119,7 +8119,7 @@
      "value": 4,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -8599,6 +8599,16 @@
     ],
     [
      21,
+     "",
+     "",
+     "Christian Watson",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     20,
      "Breece Hall",
      "",
      "",
@@ -8622,16 +8632,6 @@
      "",
      "",
      "Ladd McConkey",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     20,
-     "",
-     "",
-     "Christian Watson",
      "",
      "",
      "",
@@ -9326,7 +9326,7 @@
      "value": 52,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -9362,7 +9362,7 @@
      "value": 41,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -9452,7 +9452,7 @@
      "value": 28,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -9600,10 +9600,19 @@
      "projectionWeek": null
     },
     {
-     "name": "Breece Hall",
-     "pos": "RB",
+     "name": "Christian Watson",
+     "pos": "WR",
      "value": 21,
      "baselineValue": 24,
+     "sheetValue": 12,
+     "projection": 13.71,
+     "projectionWeek": 14
+    },
+    {
+     "name": "Breece Hall",
+     "pos": "RB",
+     "value": 20,
+     "baselineValue": 23,
      "sheetValue": 37,
      "projection": 10.41,
      "projectionWeek": 14
@@ -9614,7 +9623,7 @@
      "value": 20,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -9624,15 +9633,6 @@
      "baselineValue": 23,
      "sheetValue": 23,
      "projection": 11.29,
-     "projectionWeek": 14
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 20,
-     "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -9675,9 +9675,9 @@
      "name": "Matthew Golden",
      "pos": "WR",
      "value": 18,
-     "baselineValue": 21,
+     "baselineValue": 20,
      "sheetValue": 5,
-     "projection": 13.88,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -9821,7 +9821,7 @@
      "value": 10,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -9857,7 +9857,7 @@
      "value": 10,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -9920,7 +9920,7 @@
      "value": 7,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -10127,7 +10127,7 @@
      "value": 3,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -10607,6 +10607,16 @@
     ],
     [
      19,
+     "",
+     "",
+     "Christian Watson",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     18,
      "Breece Hall",
      "",
      "",
@@ -10630,16 +10640,6 @@
      "",
      "",
      "Ladd McConkey",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     18,
-     "",
-     "",
-     "Christian Watson",
      "",
      "",
      "",
@@ -10686,7 +10686,7 @@
      ""
     ],
     [
-     16,
+     15,
      "",
      "",
      "Matthew Golden",
@@ -11334,7 +11334,7 @@
      "value": 53,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -11370,7 +11370,7 @@
      "value": 41,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -11460,7 +11460,7 @@
      "value": 26,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -11608,10 +11608,19 @@
      "projectionWeek": null
     },
     {
-     "name": "Breece Hall",
-     "pos": "RB",
+     "name": "Christian Watson",
+     "pos": "WR",
      "value": 19,
      "baselineValue": 24,
+     "sheetValue": 12,
+     "projection": 13.71,
+     "projectionWeek": 14
+    },
+    {
+     "name": "Breece Hall",
+     "pos": "RB",
+     "value": 18,
+     "baselineValue": 23,
      "sheetValue": 37,
      "projection": 10.41,
      "projectionWeek": 14
@@ -11622,7 +11631,7 @@
      "value": 18,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -11632,15 +11641,6 @@
      "baselineValue": 23,
      "sheetValue": 23,
      "projection": 11.29,
-     "projectionWeek": 14
-    },
-    {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 18,
-     "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -11682,10 +11682,10 @@
     {
      "name": "Matthew Golden",
      "pos": "WR",
-     "value": 16,
-     "baselineValue": 21,
+     "value": 15,
+     "baselineValue": 20,
      "sheetValue": 5,
-     "projection": 13.88,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -11829,7 +11829,7 @@
      "value": 8,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -11865,7 +11865,7 @@
      "value": 8,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -11928,7 +11928,7 @@
      "value": 5,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -12135,7 +12135,7 @@
      "value": 2,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -12637,16 +12637,6 @@
      22,
      "",
      "",
-     "Matthew Golden",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     22,
-     "",
-     "",
      "",
      "",
      "George Kittle",
@@ -12658,6 +12648,16 @@
      "Blake Corum",
      "",
      "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     21,
+     "",
+     "",
+     "Matthew Golden",
      "",
      "",
      "",
@@ -13351,7 +13351,7 @@
      "value": 47,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -13396,7 +13396,7 @@
      "value": 38,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -13558,7 +13558,7 @@
      "value": 26,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -13592,16 +13592,16 @@
      "name": "Christian Watson",
      "pos": "WR",
      "value": 24,
-     "baselineValue": 23,
+     "baselineValue": 24,
      "sheetValue": 12,
-     "projection": 13.7,
+     "projection": 13.71,
      "projectionWeek": 14
     },
     {
      "name": "Breece Hall",
      "pos": "RB",
      "value": 23,
-     "baselineValue": 24,
+     "baselineValue": 23,
      "sheetValue": 37,
      "projection": 10.41,
      "projectionWeek": 14
@@ -13634,15 +13634,6 @@
      "projectionWeek": 14
     },
     {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "value": 22,
-     "baselineValue": 21,
-     "sheetValue": 5,
-     "projection": 13.88,
-     "projectionWeek": 14
-    },
-    {
      "name": "George Kittle",
      "pos": "TE",
      "value": 22,
@@ -13658,6 +13649,15 @@
      "baselineValue": 26,
      "sheetValue": 3,
      "projection": 15.01,
+     "projectionWeek": 14
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "value": 21,
+     "baselineValue": 20,
+     "sheetValue": 5,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -13684,7 +13684,7 @@
      "value": 19,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -13810,7 +13810,7 @@
      "value": 13,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -13837,7 +13837,7 @@
      "value": 13,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -13918,7 +13918,7 @@
      "value": 9,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -14170,7 +14170,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -14592,20 +14592,20 @@
      ""
     ],
     [
-     22,
-     "Breece Hall",
+     23,
      "",
      "",
+     "Christian Watson",
      "",
      "",
      "",
      ""
     ],
     [
-     22,
+     21,
+     "Breece Hall",
      "",
      "",
-     "Christian Watson",
      "",
      "",
      "",
@@ -14655,19 +14655,19 @@
      20,
      "",
      "",
-     "Matthew Golden",
      "",
      "",
+     "George Kittle",
      "",
      ""
     ],
     [
-     20,
+     19,
      "",
      "",
+     "Matthew Golden",
      "",
      "",
-     "George Kittle",
      "",
      ""
     ],
@@ -15359,7 +15359,7 @@
      "value": 48,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -15404,7 +15404,7 @@
      "value": 38,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -15557,7 +15557,7 @@
      "value": 25,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -15597,21 +15597,21 @@
      "projectionWeek": 14
     },
     {
-     "name": "Breece Hall",
-     "pos": "RB",
-     "value": 22,
+     "name": "Christian Watson",
+     "pos": "WR",
+     "value": 23,
      "baselineValue": 24,
-     "sheetValue": 37,
-     "projection": 10.41,
+     "sheetValue": 12,
+     "projection": 13.71,
      "projectionWeek": 14
     },
     {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 22,
+     "name": "Breece Hall",
+     "pos": "RB",
+     "value": 21,
      "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
+     "sheetValue": 37,
+     "projection": 10.41,
      "projectionWeek": 14
     },
     {
@@ -15651,21 +15651,21 @@
      "projectionWeek": 14
     },
     {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "value": 20,
-     "baselineValue": 21,
-     "sheetValue": 5,
-     "projection": 13.88,
-     "projectionWeek": 14
-    },
-    {
      "name": "George Kittle",
      "pos": "TE",
      "value": 20,
      "baselineValue": 26.285714285714285,
      "sheetValue": 2,
      "projection": 10.02,
+     "projectionWeek": 14
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "value": 19,
+     "baselineValue": 20,
+     "sheetValue": 5,
+     "projection": 13.7,
      "projectionWeek": 14
     },
     {
@@ -15692,7 +15692,7 @@
      "value": 17,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -15818,7 +15818,7 @@
      "value": 11,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -15845,7 +15845,7 @@
      "value": 11,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -15908,7 +15908,7 @@
      "value": 8,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -16178,7 +16178,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -16600,20 +16600,20 @@
      ""
     ],
     [
-     20,
-     "Breece Hall",
+     21,
      "",
      "",
+     "Christian Watson",
      "",
      "",
      "",
      ""
     ],
     [
-     20,
+     19,
+     "Breece Hall",
      "",
      "",
-     "Christian Watson",
      "",
      "",
      "",
@@ -16653,16 +16653,6 @@
      18,
      "",
      "",
-     "Matthew Golden",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     18,
-     "",
-     "",
      "",
      "",
      "George Kittle",
@@ -16674,6 +16664,16 @@
      "Blake Corum",
      "",
      "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     17,
+     "",
+     "",
+     "Matthew Golden",
      "",
      "",
      "",
@@ -17367,7 +17367,7 @@
      "value": 49,
      "baselineValue": 59,
      "sheetValue": 60,
-     "projection": 16.19,
+     "projection": 16.27,
      "projectionWeek": 14
     },
     {
@@ -17412,7 +17412,7 @@
      "value": 37,
      "baselineValue": 46.857142857142854,
      "sheetValue": 36,
-     "projection": 21.65,
+     "projection": 21.6,
      "projectionWeek": 14
     },
     {
@@ -17565,7 +17565,7 @@
      "value": 23,
      "baselineValue": 32,
      "sheetValue": 13,
-     "projection": 10.12,
+     "projection": 10.53,
      "projectionWeek": 14
     },
     {
@@ -17605,21 +17605,21 @@
      "projectionWeek": 14
     },
     {
-     "name": "Breece Hall",
-     "pos": "RB",
-     "value": 20,
+     "name": "Christian Watson",
+     "pos": "WR",
+     "value": 21,
      "baselineValue": 24,
-     "sheetValue": 37,
-     "projection": 10.41,
+     "sheetValue": 12,
+     "projection": 13.71,
      "projectionWeek": 14
     },
     {
-     "name": "Christian Watson",
-     "pos": "WR",
-     "value": 20,
+     "name": "Breece Hall",
+     "pos": "RB",
+     "value": 19,
      "baselineValue": 23,
-     "sheetValue": 12,
-     "projection": 13.7,
+     "sheetValue": 37,
+     "projection": 10.41,
      "projectionWeek": 14
     },
     {
@@ -17650,15 +17650,6 @@
      "projectionWeek": 14
     },
     {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "value": 18,
-     "baselineValue": 21,
-     "sheetValue": 5,
-     "projection": 13.88,
-     "projectionWeek": 14
-    },
-    {
      "name": "George Kittle",
      "pos": "TE",
      "value": 18,
@@ -17677,6 +17668,15 @@
      "projectionWeek": 14
     },
     {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "value": 17,
+     "baselineValue": 20,
+     "sheetValue": 5,
+     "projection": 13.7,
+     "projectionWeek": 14
+    },
+    {
      "name": "Lamar Jackson",
      "pos": "QB",
      "value": 16,
@@ -17691,7 +17691,7 @@
      "value": 15,
      "baselineValue": 23,
      "sheetValue": 8,
-     "projection": 13.84,
+     "projection": 13.81,
      "projectionWeek": 14
     },
     {
@@ -17826,7 +17826,7 @@
      "value": 9,
      "baselineValue": 11,
      "sheetValue": 10,
-     "projection": 10.78,
+     "projection": 10.87,
      "projectionWeek": 14
     },
     {
@@ -17853,7 +17853,7 @@
      "value": 9,
      "baselineValue": 11.428571428571429,
      "sheetValue": 2,
-     "projection": 7.34,
+     "projection": 7.19,
      "projectionWeek": 14
     },
     {
@@ -17925,7 +17925,7 @@
      "value": 6,
      "baselineValue": 8,
      "sheetValue": 10,
-     "projection": 9.51,
+     "projection": 9.47,
      "projectionWeek": 14
     },
     {
@@ -18186,7 +18186,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 15.4,
+     "projection": 15.35,
      "projectionWeek": 14
     },
     {
@@ -18533,17 +18533,17 @@
   },
   "Breece Hall": {
    "pos": "RB",
-   "baselineValue": 24,
+   "baselineValue": 23,
    "values": {
-    "Standard_8": 22,
-    "Standard_10": 20,
-    "Standard_12": 18,
-    "HalfPPR_8": 23,
-    "HalfPPR_10": 21,
-    "HalfPPR_12": 19,
+    "Standard_8": 21,
+    "Standard_10": 19,
+    "Standard_12": 17,
+    "HalfPPR_8": 22,
+    "HalfPPR_10": 20,
+    "HalfPPR_12": 18,
     "FullPPR_8": 23,
-    "FullPPR_10": 22,
-    "FullPPR_12": 20
+    "FullPPR_10": 21,
+    "FullPPR_12": 19
    },
    "sheetValue": 37
   },
@@ -19125,17 +19125,17 @@
   },
   "Christian Watson": {
    "pos": "WR",
-   "baselineValue": 23,
+   "baselineValue": 24,
    "values": {
-    "Standard_8": 20,
-    "Standard_10": 18,
-    "Standard_12": 16,
-    "HalfPPR_8": 22,
-    "HalfPPR_10": 20,
-    "HalfPPR_12": 18,
+    "Standard_8": 21,
+    "Standard_10": 19,
+    "Standard_12": 17,
+    "HalfPPR_8": 23,
+    "HalfPPR_10": 21,
+    "HalfPPR_12": 19,
     "FullPPR_8": 24,
-    "FullPPR_10": 22,
-    "FullPPR_12": 20
+    "FullPPR_10": 23,
+    "FullPPR_12": 21
    },
    "sheetValue": 12
   },
@@ -19445,17 +19445,17 @@
   },
   "Matthew Golden": {
    "pos": "WR",
-   "baselineValue": 21,
+   "baselineValue": 20,
    "values": {
-    "Standard_8": 19,
-    "Standard_10": 17,
+    "Standard_8": 18,
+    "Standard_10": 16,
     "Standard_12": 14,
-    "HalfPPR_8": 20,
+    "HalfPPR_8": 19,
     "HalfPPR_10": 18,
-    "HalfPPR_12": 16,
-    "FullPPR_8": 22,
-    "FullPPR_10": 20,
-    "FullPPR_12": 18
+    "HalfPPR_12": 15,
+    "FullPPR_8": 21,
+    "FullPPR_10": 19,
+    "FullPPR_12": 17
    },
    "sheetValue": 5
   },
