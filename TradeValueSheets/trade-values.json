@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T01:22:41Z",
+ "generatedAt": "2026-12-20T07:00:09Z",
  "baseline": {
   "label": "Half PPR, 10-team",
   "source": "the live Trade Values Google Sheet",
@@ -11,7 +11,7 @@
  "reseed": {
   "week": 15,
   "season": 2026,
-  "snapshotIndex": 18,
+  "snapshotIndex": 19,
   "previousWeek": 14,
   "weight": 0.45,
   "rankShare": 0.7,
@@ -195,16 +195,6 @@
      ""
     ],
     [
-     57,
-     "James Cook III",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
      56,
      "Bijan Robinson",
      "",
@@ -217,6 +207,16 @@
     [
      56,
      "Jonathan Taylor",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     56,
+     "James Cook III",
      "",
      "",
      "",
@@ -265,10 +265,10 @@
      ""
     ],
     [
-     46,
+     45,
+     "Chase Brown",
      "",
      "",
-     "CeeDee Lamb",
      "",
      "",
      "",
@@ -276,9 +276,9 @@
     ],
     [
      45,
-     "Chase Brown",
      "",
      "",
+     "CeeDee Lamb",
      "",
      "",
      "",
@@ -425,7 +425,7 @@
      ""
     ],
     [
-     30,
+     29,
      "D'Andre Swift",
      "",
      "",
@@ -447,6 +447,16 @@
     [
      28,
      "Breece Hall",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     28,
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -506,29 +516,9 @@
     ],
     [
      27,
-     "Josh Jacobs",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     27,
      "",
      "",
      "Parker Washington",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     27,
-     "",
-     "",
-     "Zay Flowers",
      "",
      "",
      "",
@@ -543,6 +533,16 @@
      "",
      "",
      "Lamar Jackson"
+    ],
+    [
+     26,
+     "",
+     "",
+     "Zay Flowers",
+     "",
+     "",
+     "",
+     ""
     ],
     [
      26,
@@ -1212,7 +1212,7 @@
      "value": 63,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -1230,16 +1230,7 @@
      "value": 60,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
-     "projectionWeek": 15
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 57,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -1248,7 +1239,7 @@
      "value": 56,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -1257,7 +1248,16 @@
      "value": 56,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 56,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
@@ -1266,7 +1266,7 @@
      "value": 55,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -1293,16 +1293,7 @@
      "value": 51,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
-     "projectionWeek": 15
-    },
-    {
-     "name": "CeeDee Lamb",
-     "pos": "WR",
-     "value": 46,
-     "baselineValue": 52,
-     "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -1311,7 +1302,16 @@
      "value": 45,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
+     "projectionWeek": 15
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "value": 45,
+     "baselineValue": 51,
+     "sheetValue": 47,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -1320,7 +1320,7 @@
      "value": 43,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -1329,7 +1329,7 @@
      "value": 43,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -1338,7 +1338,7 @@
      "value": 42,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -1347,7 +1347,7 @@
      "value": 41,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -1374,7 +1374,7 @@
      "value": 37,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -1392,7 +1392,7 @@
      "value": 36,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -1419,7 +1419,7 @@
      "value": 33,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -1428,7 +1428,7 @@
      "value": 31,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -1437,16 +1437,16 @@
      "value": 31,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "value": 30,
-     "baselineValue": 28,
+     "value": 29,
+     "baselineValue": 27,
      "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 11.95,
      "projectionWeek": 15
     },
     {
@@ -1468,12 +1468,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 28,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Nico Collins",
      "pos": "WR",
      "value": 28,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -1482,7 +1491,7 @@
      "value": 28,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -1491,7 +1500,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -1513,30 +1522,12 @@
      "projectionWeek": 15
     },
     {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 27,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
-     "projectionWeek": 15
-    },
-    {
      "name": "Parker Washington",
      "pos": "WR",
      "value": 27,
      "baselineValue": 29.2,
      "sheetValue": 13,
      "projection": 8.63,
-     "projectionWeek": 15
-    },
-    {
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "value": 27,
-     "baselineValue": 28,
-     "sheetValue": 25,
-     "projection": 13.6,
      "projectionWeek": 15
     },
     {
@@ -1547,6 +1538,15 @@
      "sheetValue": 25,
      "projection": null,
      "projectionWeek": null
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "value": 26,
+     "baselineValue": 27,
+     "sheetValue": 25,
+     "projection": 13.52,
+     "projectionWeek": 15
     },
     {
      "name": "George Kittle",
@@ -1563,7 +1563,7 @@
      "value": 25,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -1572,7 +1572,7 @@
      "value": 25,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -1581,7 +1581,7 @@
      "value": 24,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -1599,7 +1599,7 @@
      "value": 23,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -1617,7 +1617,7 @@
      "value": 22,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -1653,7 +1653,7 @@
      "value": 19,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -1671,7 +1671,7 @@
      "value": 19,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -1698,7 +1698,7 @@
      "value": 17,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -1725,7 +1725,7 @@
      "value": 16,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -1752,7 +1752,7 @@
      "value": 15,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -1797,7 +1797,7 @@
      "value": 13,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -1815,7 +1815,7 @@
      "value": 13,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -1833,7 +1833,7 @@
      "value": 13,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -1860,7 +1860,7 @@
      "value": 11,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -1887,7 +1887,7 @@
      "value": 10,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -1896,7 +1896,7 @@
      "value": 10,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -1923,7 +1923,7 @@
      "value": 9,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -1932,7 +1932,7 @@
      "value": 9,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -1941,7 +1941,7 @@
      "value": 8,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -1968,7 +1968,7 @@
      "value": 7,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -2031,7 +2031,7 @@
      "value": 7,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -2049,7 +2049,7 @@
      "value": 6,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -2067,7 +2067,7 @@
      "value": 6,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -2203,8 +2203,8 @@
      ""
     ],
     [
-     60,
-     "James Cook III",
+     59,
+     "Jonathan Taylor",
      "",
      "",
      "",
@@ -2214,7 +2214,7 @@
     ],
     [
      59,
-     "Jonathan Taylor",
+     "James Cook III",
      "",
      "",
      "",
@@ -2273,7 +2273,7 @@
      ""
     ],
     [
-     47,
+     46,
      "",
      "",
      "CeeDee Lamb",
@@ -2434,19 +2434,19 @@
     ],
     [
      28,
-     "D'Andre Swift",
      "",
      "",
+     "Chris Olave",
      "",
      "",
      "",
      ""
     ],
     [
-     28,
+     27,
+     "D'Andre Swift",
      "",
      "",
-     "Chris Olave",
      "",
      "",
      "",
@@ -2475,6 +2475,16 @@
     [
      26,
      "Breece Hall",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     26,
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -2514,29 +2524,9 @@
     ],
     [
      25,
-     "Josh Jacobs",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     25,
      "",
      "",
      "Parker Washington",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     25,
-     "",
-     "",
-     "Zay Flowers",
      "",
      "",
      "",
@@ -2557,6 +2547,16 @@
      "Kyren Williams",
      "",
      "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     24,
+     "",
+     "",
+     "Zay Flowers",
      "",
      "",
      "",
@@ -3220,7 +3220,7 @@
      "value": 67,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -3238,16 +3238,7 @@
      "value": 63,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
-     "projectionWeek": 15
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 60,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -3256,7 +3247,16 @@
      "value": 59,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 59,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
@@ -3265,7 +3265,7 @@
      "value": 58,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -3274,7 +3274,7 @@
      "value": 58,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -3301,16 +3301,16 @@
      "value": 53,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 47,
-     "baselineValue": 52,
+     "value": 46,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -3319,7 +3319,7 @@
      "value": 45,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -3328,7 +3328,7 @@
      "value": 44,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -3337,7 +3337,7 @@
      "value": 44,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -3346,7 +3346,7 @@
      "value": 42,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -3355,7 +3355,7 @@
      "value": 42,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -3382,7 +3382,7 @@
      "value": 36,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -3391,7 +3391,7 @@
      "value": 36,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -3427,7 +3427,7 @@
      "value": 32,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -3436,7 +3436,7 @@
      "value": 29,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -3445,16 +3445,7 @@
      "value": 29,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
-     "projectionWeek": 15
-    },
-    {
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "value": 28,
-     "baselineValue": 28,
-     "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -3467,12 +3458,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "value": 27,
+     "baselineValue": 27,
+     "sheetValue": 36,
+     "projection": 11.95,
+     "projectionWeek": 15
+    },
+    {
      "name": "Nico Collins",
      "pos": "WR",
      "value": 27,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -3481,7 +3481,7 @@
      "value": 27,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -3494,12 +3494,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 26,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Tee Higgins",
      "pos": "WR",
      "value": 26,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -3521,30 +3530,12 @@
      "projectionWeek": 15
     },
     {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 25,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
-     "projectionWeek": 15
-    },
-    {
      "name": "Parker Washington",
      "pos": "WR",
      "value": 25,
      "baselineValue": 29.2,
      "sheetValue": 13,
      "projection": 8.63,
-     "projectionWeek": 15
-    },
-    {
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "value": 25,
-     "baselineValue": 28,
-     "sheetValue": 25,
-     "projection": 13.6,
      "projectionWeek": 15
     },
     {
@@ -3562,7 +3553,16 @@
      "value": 24,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
+     "projectionWeek": 15
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "value": 24,
+     "baselineValue": 27,
+     "sheetValue": 25,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -3580,7 +3580,7 @@
      "value": 23,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -3598,7 +3598,7 @@
      "value": 22,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -3607,7 +3607,7 @@
      "value": 21,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -3625,7 +3625,7 @@
      "value": 20,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -3643,7 +3643,7 @@
      "value": 18,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -3652,7 +3652,7 @@
      "value": 18,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -3706,7 +3706,7 @@
      "value": 15,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -3733,7 +3733,7 @@
      "value": 14,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -3751,7 +3751,7 @@
      "value": 13,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -3805,7 +3805,7 @@
      "value": 11,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -3823,7 +3823,7 @@
      "value": 11,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -3841,7 +3841,7 @@
      "value": 11,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -3868,7 +3868,7 @@
      "value": 9,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -3895,7 +3895,7 @@
      "value": 8,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -3904,7 +3904,7 @@
      "value": 8,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -3931,7 +3931,7 @@
      "value": 7,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -3940,7 +3940,7 @@
      "value": 7,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -3949,7 +3949,7 @@
      "value": 6,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -3976,7 +3976,7 @@
      "value": 5,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -4039,7 +4039,7 @@
      "value": 5,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -4057,7 +4057,7 @@
      "value": 4,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -4075,7 +4075,7 @@
      "value": 4,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -4211,8 +4211,8 @@
      ""
     ],
     [
-     63,
-     "James Cook III",
+     62,
+     "Jonathan Taylor",
      "",
      "",
      "",
@@ -4222,7 +4222,7 @@
     ],
     [
      62,
-     "Jonathan Taylor",
+     "James Cook III",
      "",
      "",
      "",
@@ -4281,7 +4281,7 @@
      ""
     ],
     [
-     47,
+     46,
      "",
      "",
      "CeeDee Lamb",
@@ -4441,20 +4441,20 @@
      ""
     ],
     [
-     27,
-     "D'Andre Swift",
+     26,
      "",
      "",
+     "Chris Olave",
      "",
      "",
      "",
      ""
     ],
     [
-     26,
+     25,
+     "D'Andre Swift",
      "",
      "",
-     "Chris Olave",
      "",
      "",
      "",
@@ -4483,6 +4483,16 @@
     [
      24,
      "Breece Hall",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     24,
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -4522,29 +4532,9 @@
     ],
     [
      23,
-     "Josh Jacobs",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     23,
      "",
      "",
      "Parker Washington",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     23,
-     "",
-     "",
-     "Zay Flowers",
      "",
      "",
      "",
@@ -4559,6 +4549,16 @@
      "",
      "",
      "Lamar Jackson"
+    ],
+    [
+     22,
+     "",
+     "",
+     "Zay Flowers",
+     "",
+     "",
+     "",
+     ""
     ],
     [
      22,
@@ -5228,7 +5228,7 @@
      "value": 71,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -5246,16 +5246,7 @@
      "value": 67,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
-     "projectionWeek": 15
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 63,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -5264,7 +5255,16 @@
      "value": 62,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 62,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
@@ -5273,7 +5273,7 @@
      "value": 61,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -5282,7 +5282,7 @@
      "value": 61,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -5309,16 +5309,16 @@
      "value": 54,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 47,
-     "baselineValue": 52,
+     "value": 46,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -5327,7 +5327,7 @@
      "value": 45,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -5336,7 +5336,7 @@
      "value": 44,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -5345,7 +5345,7 @@
      "value": 44,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -5354,7 +5354,7 @@
      "value": 42,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -5363,7 +5363,7 @@
      "value": 41,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -5390,7 +5390,7 @@
      "value": 35,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -5399,7 +5399,7 @@
      "value": 35,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -5435,7 +5435,7 @@
      "value": 30,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -5444,7 +5444,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -5453,16 +5453,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
-     "projectionWeek": 15
-    },
-    {
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "value": 27,
-     "baselineValue": 28,
-     "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -5475,12 +5466,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "value": 25,
+     "baselineValue": 27,
+     "sheetValue": 36,
+     "projection": 11.95,
+     "projectionWeek": 15
+    },
+    {
      "name": "Nico Collins",
      "pos": "WR",
      "value": 25,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -5489,7 +5489,7 @@
      "value": 25,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -5502,12 +5502,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 24,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Tee Higgins",
      "pos": "WR",
      "value": 24,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -5529,30 +5538,12 @@
      "projectionWeek": 15
     },
     {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 23,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
-     "projectionWeek": 15
-    },
-    {
      "name": "Parker Washington",
      "pos": "WR",
      "value": 23,
      "baselineValue": 29.2,
      "sheetValue": 13,
      "projection": 8.63,
-     "projectionWeek": 15
-    },
-    {
-     "name": "Zay Flowers",
-     "pos": "WR",
-     "value": 23,
-     "baselineValue": 28,
-     "sheetValue": 25,
-     "projection": 13.6,
      "projectionWeek": 15
     },
     {
@@ -5563,6 +5554,15 @@
      "sheetValue": 25,
      "projection": null,
      "projectionWeek": null
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "value": 22,
+     "baselineValue": 27,
+     "sheetValue": 25,
+     "projection": 13.52,
+     "projectionWeek": 15
     },
     {
      "name": "George Kittle",
@@ -5579,7 +5579,7 @@
      "value": 21,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -5588,7 +5588,7 @@
      "value": 21,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -5597,7 +5597,7 @@
      "value": 20,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -5615,7 +5615,7 @@
      "value": 19,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -5633,7 +5633,7 @@
      "value": 17,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -5669,7 +5669,7 @@
      "value": 15,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -5687,7 +5687,7 @@
      "value": 15,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -5714,7 +5714,7 @@
      "value": 13,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -5741,7 +5741,7 @@
      "value": 12,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -5759,7 +5759,7 @@
      "value": 11,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -5804,7 +5804,7 @@
      "value": 9,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -5831,7 +5831,7 @@
      "value": 9,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -5849,7 +5849,7 @@
      "value": 9,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -5876,7 +5876,7 @@
      "value": 7,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -5894,7 +5894,7 @@
      "value": 7,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -5912,7 +5912,7 @@
      "value": 6,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -5939,7 +5939,7 @@
      "value": 6,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -5948,7 +5948,7 @@
      "value": 6,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -5975,7 +5975,7 @@
      "value": 4,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -5984,7 +5984,7 @@
      "value": 4,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -6047,7 +6047,7 @@
      "value": 4,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -6065,7 +6065,7 @@
      "value": 3,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -6083,7 +6083,7 @@
      "value": 3,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -6259,8 +6259,8 @@
      ""
     ],
     [
-     56,
-     "James Cook III",
+     55,
+     "Jonathan Taylor",
      "",
      "",
      "",
@@ -6270,7 +6270,7 @@
     ],
     [
      55,
-     "Jonathan Taylor",
+     "James Cook III",
      "",
      "",
      "",
@@ -6509,7 +6509,7 @@
      ""
     ],
     [
-     28,
+     27,
      "D'Andre Swift",
      "",
      "",
@@ -6519,7 +6519,7 @@
      ""
     ],
     [
-     28,
+     27,
      "",
      "",
      "Zay Flowers",
@@ -6540,7 +6540,7 @@
     ],
     [
      26,
-     "Bucky Irving",
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -6550,7 +6550,7 @@
     ],
     [
      26,
-     "Josh Jacobs",
+     "Bucky Irving",
      "",
      "",
      "",
@@ -7236,7 +7236,7 @@
      "value": 65,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -7263,7 +7263,7 @@
      "value": 59,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -7272,7 +7272,7 @@
      "value": 58,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -7281,7 +7281,7 @@
      "value": 58,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -7294,21 +7294,21 @@
      "projectionWeek": 15
     },
     {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 56,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
-     "projectionWeek": 15
-    },
-    {
      "name": "Jonathan Taylor",
      "pos": "RB",
      "value": 55,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 55,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
@@ -7317,16 +7317,16 @@
      "value": 53,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
      "value": 48,
-     "baselineValue": 52,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -7335,7 +7335,7 @@
      "value": 47,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -7344,7 +7344,7 @@
      "value": 46,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -7353,7 +7353,7 @@
      "value": 42,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -7362,7 +7362,7 @@
      "value": 41,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -7371,7 +7371,7 @@
      "value": 40,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -7380,7 +7380,7 @@
      "value": 40,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -7434,7 +7434,7 @@
      "value": 35,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -7443,7 +7443,7 @@
      "value": 35,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -7461,7 +7461,7 @@
      "value": 30,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -7470,7 +7470,7 @@
      "value": 30,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -7479,7 +7479,7 @@
      "value": 29,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -7488,7 +7488,7 @@
      "value": 29,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -7497,7 +7497,7 @@
      "value": 29,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -7521,19 +7521,19 @@
     {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "value": 28,
-     "baselineValue": 28,
+     "value": 27,
+     "baselineValue": 27,
      "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 11.95,
      "projectionWeek": 15
     },
     {
      "name": "Zay Flowers",
      "pos": "WR",
-     "value": 28,
-     "baselineValue": 28,
+     "value": 27,
+     "baselineValue": 27,
      "sheetValue": 25,
-     "projection": 13.6,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -7546,6 +7546,15 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 26,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Bucky Irving",
      "pos": "RB",
      "value": 26,
@@ -7555,21 +7564,12 @@
      "projectionWeek": 15
     },
     {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 26,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
-     "projectionWeek": 15
-    },
-    {
      "name": "Christian Watson",
      "pos": "WR",
      "value": 26,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -7578,7 +7578,7 @@
      "value": 26,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -7596,7 +7596,7 @@
      "value": 25,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -7623,7 +7623,7 @@
      "value": 24,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -7641,7 +7641,7 @@
      "value": 21,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -7659,7 +7659,7 @@
      "value": 21,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -7668,7 +7668,7 @@
      "value": 20,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -7731,7 +7731,7 @@
      "value": 16,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -7740,7 +7740,7 @@
      "value": 16,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -7785,7 +7785,7 @@
      "value": 14,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -7794,7 +7794,7 @@
      "value": 14,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -7821,7 +7821,7 @@
      "value": 13,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -7839,7 +7839,7 @@
      "value": 12,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -7875,7 +7875,7 @@
      "value": 12,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -7884,7 +7884,7 @@
      "value": 12,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -7911,7 +7911,7 @@
      "value": 9,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -7929,7 +7929,7 @@
      "value": 8,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -7956,7 +7956,7 @@
      "value": 7,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -7965,7 +7965,7 @@
      "value": 7,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -8010,7 +8010,7 @@
      "value": 5,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -8073,7 +8073,7 @@
      "value": 5,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -8100,7 +8100,7 @@
      "value": 4,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -8118,7 +8118,7 @@
      "value": 4,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -8268,7 +8268,7 @@
     ],
     [
      58,
-     "James Cook III",
+     "Jonathan Taylor",
      "",
      "",
      "",
@@ -8278,7 +8278,7 @@
     ],
     [
      58,
-     "Jonathan Taylor",
+     "James Cook III",
      "",
      "",
      "",
@@ -8297,7 +8297,7 @@
      ""
     ],
     [
-     50,
+     49,
      "",
      "",
      "CeeDee Lamb",
@@ -8517,7 +8517,7 @@
      ""
     ],
     [
-     27,
+     26,
      "D'Andre Swift",
      "",
      "",
@@ -8527,7 +8527,7 @@
      ""
     ],
     [
-     27,
+     26,
      "",
      "",
      "Zay Flowers",
@@ -8548,6 +8548,16 @@
     ],
     [
      25,
+     "Josh Jacobs",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     25,
      "",
      "",
      "Christian Watson",
@@ -8559,16 +8569,6 @@
     [
      24,
      "Bucky Irving",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     24,
-     "Josh Jacobs",
      "",
      "",
      "",
@@ -9244,7 +9244,7 @@
      "value": 70,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -9262,7 +9262,7 @@
      "value": 62,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -9280,7 +9280,7 @@
      "value": 62,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -9289,7 +9289,7 @@
      "value": 61,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -9302,21 +9302,21 @@
      "projectionWeek": 15
     },
     {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 58,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
-     "projectionWeek": 15
-    },
-    {
      "name": "Jonathan Taylor",
      "pos": "RB",
      "value": 58,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 58,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
@@ -9325,16 +9325,16 @@
      "value": 56,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 50,
-     "baselineValue": 52,
+     "value": 49,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -9343,7 +9343,7 @@
      "value": 48,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -9352,7 +9352,7 @@
      "value": 47,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -9361,7 +9361,7 @@
      "value": 42,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -9370,7 +9370,7 @@
      "value": 41,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -9379,7 +9379,7 @@
      "value": 40,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -9388,7 +9388,7 @@
      "value": 40,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -9424,7 +9424,7 @@
      "value": 35,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -9433,7 +9433,7 @@
      "value": 35,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -9469,7 +9469,7 @@
      "value": 29,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -9478,7 +9478,7 @@
      "value": 29,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -9487,7 +9487,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -9496,7 +9496,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -9505,7 +9505,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -9529,19 +9529,19 @@
     {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "value": 27,
-     "baselineValue": 28,
+     "value": 26,
+     "baselineValue": 27,
      "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 11.95,
      "projectionWeek": 15
     },
     {
      "name": "Zay Flowers",
      "pos": "WR",
-     "value": 27,
-     "baselineValue": 28,
+     "value": 26,
+     "baselineValue": 27,
      "sheetValue": 25,
-     "projection": 13.6,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -9554,12 +9554,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 25,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Christian Watson",
      "pos": "WR",
      "value": 25,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -9572,21 +9581,12 @@
      "projectionWeek": 15
     },
     {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 24,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
-     "projectionWeek": 15
-    },
-    {
      "name": "Matthew Golden",
      "pos": "WR",
      "value": 24,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -9604,7 +9604,7 @@
      "value": 23,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -9631,7 +9631,7 @@
      "value": 22,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -9649,7 +9649,7 @@
      "value": 19,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -9667,7 +9667,7 @@
      "value": 19,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -9676,7 +9676,7 @@
      "value": 18,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -9739,7 +9739,7 @@
      "value": 14,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -9748,7 +9748,7 @@
      "value": 14,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -9793,7 +9793,7 @@
      "value": 12,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -9802,7 +9802,7 @@
      "value": 12,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -9829,7 +9829,7 @@
      "value": 11,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -9847,7 +9847,7 @@
      "value": 10,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -9883,7 +9883,7 @@
      "value": 10,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -9892,7 +9892,7 @@
      "value": 10,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -9919,7 +9919,7 @@
      "value": 8,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -9937,7 +9937,7 @@
      "value": 7,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -9964,7 +9964,7 @@
      "value": 6,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -9973,7 +9973,7 @@
      "value": 6,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -10018,7 +10018,7 @@
      "value": 4,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -10081,7 +10081,7 @@
      "value": 4,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -10108,7 +10108,7 @@
      "value": 3,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -10126,7 +10126,7 @@
      "value": 3,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -10275,8 +10275,8 @@
      ""
     ],
     [
-     61,
-     "James Cook III",
+     60,
+     "Jonathan Taylor",
      "",
      "",
      "",
@@ -10286,7 +10286,7 @@
     ],
     [
      60,
-     "Jonathan Taylor",
+     "James Cook III",
      "",
      "",
      "",
@@ -10305,7 +10305,7 @@
      ""
     ],
     [
-     51,
+     50,
      "",
      "",
      "CeeDee Lamb",
@@ -10525,7 +10525,7 @@
      ""
     ],
     [
-     25,
+     24,
      "D'Andre Swift",
      "",
      "",
@@ -10535,7 +10535,7 @@
      ""
     ],
     [
-     25,
+     24,
      "",
      "",
      "Zay Flowers",
@@ -10556,6 +10556,16 @@
     ],
     [
      23,
+     "Josh Jacobs",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     23,
      "",
      "",
      "Christian Watson",
@@ -10567,16 +10577,6 @@
     [
      22,
      "Bucky Irving",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     22,
-     "Josh Jacobs",
      "",
      "",
      "",
@@ -11252,7 +11252,7 @@
      "value": 75,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -11279,7 +11279,7 @@
      "value": 66,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -11288,7 +11288,7 @@
      "value": 65,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -11297,7 +11297,7 @@
      "value": 64,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -11310,21 +11310,21 @@
      "projectionWeek": 15
     },
     {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 61,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
-     "projectionWeek": 15
-    },
-    {
      "name": "Jonathan Taylor",
      "pos": "RB",
      "value": 60,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 60,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
@@ -11333,16 +11333,16 @@
      "value": 58,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 51,
-     "baselineValue": 52,
+     "value": 50,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -11351,7 +11351,7 @@
      "value": 49,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -11360,7 +11360,7 @@
      "value": 47,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -11369,7 +11369,7 @@
      "value": 42,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -11378,7 +11378,7 @@
      "value": 41,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -11387,7 +11387,7 @@
      "value": 40,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -11396,7 +11396,7 @@
      "value": 39,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -11450,7 +11450,7 @@
      "value": 33,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -11459,7 +11459,7 @@
      "value": 33,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -11477,7 +11477,7 @@
      "value": 27,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -11486,7 +11486,7 @@
      "value": 27,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -11495,7 +11495,7 @@
      "value": 26,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -11504,7 +11504,7 @@
      "value": 26,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -11513,7 +11513,7 @@
      "value": 26,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -11537,19 +11537,19 @@
     {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "value": 25,
-     "baselineValue": 28,
+     "value": 24,
+     "baselineValue": 27,
      "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 11.95,
      "projectionWeek": 15
     },
     {
      "name": "Zay Flowers",
      "pos": "WR",
-     "value": 25,
-     "baselineValue": 28,
+     "value": 24,
+     "baselineValue": 27,
      "sheetValue": 25,
-     "projection": 13.6,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -11562,12 +11562,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 23,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Christian Watson",
      "pos": "WR",
      "value": 23,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -11580,21 +11589,12 @@
      "projectionWeek": 15
     },
     {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 22,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
-     "projectionWeek": 15
-    },
-    {
      "name": "Matthew Golden",
      "pos": "WR",
      "value": 22,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -11612,7 +11612,7 @@
      "value": 21,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -11639,7 +11639,7 @@
      "value": 20,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -11657,7 +11657,7 @@
      "value": 17,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -11675,7 +11675,7 @@
      "value": 17,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -11684,7 +11684,7 @@
      "value": 16,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -11747,7 +11747,7 @@
      "value": 12,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -11756,7 +11756,7 @@
      "value": 12,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -11792,7 +11792,7 @@
      "value": 10,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -11801,7 +11801,7 @@
      "value": 10,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -11819,7 +11819,7 @@
      "value": 9,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -11855,7 +11855,7 @@
      "value": 8,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -11891,7 +11891,7 @@
      "value": 8,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -11900,7 +11900,7 @@
      "value": 8,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -11927,7 +11927,7 @@
      "value": 6,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -11945,7 +11945,7 @@
      "value": 5,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -11972,7 +11972,7 @@
      "value": 4,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -11981,7 +11981,7 @@
      "value": 4,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -11990,7 +11990,7 @@
      "value": 3,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -12089,7 +12089,7 @@
      "value": 3,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -12116,7 +12116,7 @@
      "value": 2,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -12134,7 +12134,7 @@
      "value": 2,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -12294,16 +12294,6 @@
     ],
     [
      54,
-     "James Cook III",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     54,
      "Jonathan Taylor",
      "",
      "",
@@ -12313,7 +12303,17 @@
      ""
     ],
     [
-     51,
+     54,
+     "James Cook III",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     50,
      "",
      "",
      "CeeDee Lamb",
@@ -12513,7 +12513,7 @@
      ""
     ],
     [
-     30,
+     29,
      "",
      "",
      "Zay Flowers",
@@ -12554,19 +12554,19 @@
     ],
     [
      27,
-     "D'Andre Swift",
      "",
      "",
+     "Matthew Golden",
      "",
      "",
      "",
      ""
     ],
     [
-     27,
+     26,
+     "D'Andre Swift",
      "",
      "",
-     "Matthew Golden",
      "",
      "",
      "",
@@ -12603,8 +12603,8 @@
      ""
     ],
     [
-     24,
-     "Bucky Irving",
+     25,
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -12614,7 +12614,7 @@
     ],
     [
      24,
-     "Josh Jacobs",
+     "Bucky Irving",
      "",
      "",
      "",
@@ -13260,7 +13260,7 @@
      "value": 67,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -13287,7 +13287,7 @@
      "value": 62,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -13305,7 +13305,7 @@
      "value": 60,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -13314,7 +13314,7 @@
      "value": 57,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -13323,16 +13323,7 @@
      "value": 56,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
-     "projectionWeek": 15
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 54,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -13341,16 +13332,25 @@
      "value": 54,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 54,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 51,
-     "baselineValue": 52,
+     "value": 50,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -13359,7 +13359,7 @@
      "value": 50,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -13368,7 +13368,7 @@
      "value": 47,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -13377,7 +13377,7 @@
      "value": 43,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -13386,7 +13386,7 @@
      "value": 41,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -13395,7 +13395,7 @@
      "value": 40,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -13404,7 +13404,7 @@
      "value": 39,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -13422,7 +13422,7 @@
      "value": 38,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -13467,7 +13467,7 @@
      "value": 34,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -13494,7 +13494,7 @@
      "value": 31,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -13503,7 +13503,7 @@
      "value": 31,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -13512,7 +13512,7 @@
      "value": 31,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -13527,10 +13527,10 @@
     {
      "name": "Zay Flowers",
      "pos": "WR",
-     "value": 30,
-     "baselineValue": 28,
+     "value": 29,
+     "baselineValue": 27,
      "sheetValue": 25,
-     "projection": 13.6,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -13539,7 +13539,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -13548,7 +13548,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -13557,16 +13557,7 @@
      "value": 28,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
-     "projectionWeek": 15
-    },
-    {
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "value": 27,
-     "baselineValue": 28,
-     "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -13575,7 +13566,16 @@
      "value": 27,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
+     "projection": 15.72,
+     "projectionWeek": 15
+    },
+    {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "value": 26,
+     "baselineValue": 27,
+     "sheetValue": 36,
+     "projection": 11.95,
      "projectionWeek": 15
     },
     {
@@ -13584,7 +13584,7 @@
      "value": 26,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -13606,21 +13606,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 25,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Bucky Irving",
      "pos": "RB",
      "value": 24,
      "baselineValue": 25,
      "sheetValue": 18,
      "projection": 13.29,
-     "projectionWeek": 15
-    },
-    {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 24,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
      "projectionWeek": 15
     },
     {
@@ -13647,7 +13647,7 @@
      "value": 23,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -13656,7 +13656,7 @@
      "value": 23,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -13674,7 +13674,7 @@
      "value": 22,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -13710,7 +13710,7 @@
      "value": 19,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -13737,7 +13737,7 @@
      "value": 18,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -13773,7 +13773,7 @@
      "value": 16,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -13782,7 +13782,7 @@
      "value": 15,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -13809,7 +13809,7 @@
      "value": 14,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -13818,7 +13818,7 @@
      "value": 13,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -13836,7 +13836,7 @@
      "value": 13,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -13872,7 +13872,7 @@
      "value": 11,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -13890,7 +13890,7 @@
      "value": 10,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -13917,7 +13917,7 @@
      "value": 10,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -13971,7 +13971,7 @@
      "value": 7,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -14007,7 +14007,7 @@
      "value": 6,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -14016,7 +14016,7 @@
      "value": 6,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -14043,7 +14043,7 @@
      "value": 3,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -14106,7 +14106,7 @@
      "value": 3,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -14124,7 +14124,7 @@
      "value": 2,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -14151,7 +14151,7 @@
      "value": 2,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -14301,16 +14301,6 @@
      ""
     ],
     [
-     57,
-     "James Cook III",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
      56,
      "Jonathan Taylor",
      "",
@@ -14321,7 +14311,17 @@
      ""
     ],
     [
-     53,
+     56,
+     "James Cook III",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     52,
      "",
      "",
      "CeeDee Lamb",
@@ -14572,16 +14572,6 @@
     ],
     [
      25,
-     "D'Andre Swift",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     25,
      "Aaron Jones Sr.",
      "",
      "",
@@ -14601,6 +14591,16 @@
      ""
     ],
     [
+     24,
+     "D'Andre Swift",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
      23,
      "Breece Hall",
      "",
@@ -14611,8 +14611,8 @@
      ""
     ],
     [
-     22,
-     "Bucky Irving",
+     23,
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -14622,7 +14622,7 @@
     ],
     [
      22,
-     "Josh Jacobs",
+     "Bucky Irving",
      "",
      "",
      "",
@@ -15268,7 +15268,7 @@
      "value": 73,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -15304,7 +15304,7 @@
      "value": 66,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -15313,7 +15313,7 @@
      "value": 64,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -15322,7 +15322,7 @@
      "value": 60,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -15331,16 +15331,7 @@
      "value": 58,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
-     "projectionWeek": 15
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 57,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -15349,16 +15340,25 @@
      "value": 56,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 56,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 53,
-     "baselineValue": 52,
+     "value": 52,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -15367,7 +15367,7 @@
      "value": 52,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -15376,7 +15376,7 @@
      "value": 49,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -15385,7 +15385,7 @@
      "value": 44,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -15394,7 +15394,7 @@
      "value": 41,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -15403,7 +15403,7 @@
      "value": 39,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -15412,7 +15412,7 @@
      "value": 39,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -15430,7 +15430,7 @@
      "value": 37,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -15475,7 +15475,7 @@
      "value": 33,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -15502,7 +15502,7 @@
      "value": 30,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -15511,7 +15511,7 @@
      "value": 30,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -15520,7 +15520,7 @@
      "value": 30,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -15536,9 +15536,9 @@
      "name": "Zay Flowers",
      "pos": "WR",
      "value": 28,
-     "baselineValue": 28,
+     "baselineValue": 27,
      "sheetValue": 25,
-     "projection": 13.6,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -15547,7 +15547,7 @@
      "value": 27,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -15556,7 +15556,7 @@
      "value": 26,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -15565,7 +15565,7 @@
      "value": 26,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -15574,16 +15574,7 @@
      "value": 26,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
-     "projectionWeek": 15
-    },
-    {
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "value": 25,
-     "baselineValue": 28,
-     "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -15592,7 +15583,7 @@
      "value": 25,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -15605,6 +15596,15 @@
      "projectionWeek": 15
     },
     {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "value": 24,
+     "baselineValue": 27,
+     "sheetValue": 36,
+     "projection": 11.95,
+     "projectionWeek": 15
+    },
+    {
      "name": "Breece Hall",
      "pos": "RB",
      "value": 23,
@@ -15614,21 +15614,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 23,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Bucky Irving",
      "pos": "RB",
      "value": 22,
      "baselineValue": 25,
      "sheetValue": 18,
      "projection": 13.29,
-     "projectionWeek": 15
-    },
-    {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 22,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
      "projectionWeek": 15
     },
     {
@@ -15655,7 +15655,7 @@
      "value": 21,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -15664,7 +15664,7 @@
      "value": 21,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -15673,7 +15673,7 @@
      "value": 21,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -15718,7 +15718,7 @@
      "value": 17,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -15745,7 +15745,7 @@
      "value": 16,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -15781,7 +15781,7 @@
      "value": 14,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -15799,7 +15799,7 @@
      "value": 12,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -15817,7 +15817,7 @@
      "value": 12,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -15826,7 +15826,7 @@
      "value": 11,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -15844,7 +15844,7 @@
      "value": 11,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -15880,7 +15880,7 @@
      "value": 9,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -15898,7 +15898,7 @@
      "value": 8,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -15925,7 +15925,7 @@
      "value": 8,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -15988,7 +15988,7 @@
      "value": 5,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -16015,7 +16015,7 @@
      "value": 4,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -16024,7 +16024,7 @@
      "value": 4,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -16051,7 +16051,7 @@
      "value": 2,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -16114,7 +16114,7 @@
      "value": 2,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -16132,7 +16132,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -16159,7 +16159,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -16309,16 +16309,6 @@
      ""
     ],
     [
-     59,
-     "James Cook III",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
      58,
      "Jonathan Taylor",
      "",
@@ -16329,7 +16319,17 @@
      ""
     ],
     [
-     54,
+     58,
+     "James Cook III",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     53,
      "",
      "",
      "CeeDee Lamb",
@@ -16529,7 +16529,7 @@
      ""
     ],
     [
-     27,
+     26,
      "",
      "",
      "Zay Flowers",
@@ -16580,16 +16580,6 @@
     ],
     [
      23,
-     "D'Andre Swift",
-     "",
-     "",
-     "",
-     "",
-     "",
-     ""
-    ],
-    [
-     23,
      "Aaron Jones Sr.",
      "",
      "",
@@ -16609,6 +16599,16 @@
      ""
     ],
     [
+     22,
+     "D'Andre Swift",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
      21,
      "Breece Hall",
      "",
@@ -16619,8 +16619,8 @@
      ""
     ],
     [
-     20,
-     "Bucky Irving",
+     21,
+     "Josh Jacobs",
      "",
      "",
      "",
@@ -16630,7 +16630,7 @@
     ],
     [
      20,
-     "Josh Jacobs",
+     "Bucky Irving",
      "",
      "",
      "",
@@ -17276,7 +17276,7 @@
      "value": 79,
      "baselineValue": 73,
      "sheetValue": 70,
-     "projection": 19.14,
+     "projection": 19.18,
      "projectionWeek": 15
     },
     {
@@ -17303,7 +17303,7 @@
      "value": 71,
      "baselineValue": 65,
      "sheetValue": 64,
-     "projection": 18.49,
+     "projection": 18.79,
      "projectionWeek": 15
     },
     {
@@ -17321,7 +17321,7 @@
      "value": 68,
      "baselineValue": 64,
      "sheetValue": 70,
-     "projection": 16.71,
+     "projection": 16.48,
      "projectionWeek": 15
     },
     {
@@ -17330,7 +17330,7 @@
      "value": 63,
      "baselineValue": 64.65714285714286,
      "sheetValue": 60,
-     "projection": 17.2,
+     "projection": 17.21,
      "projectionWeek": 15
     },
     {
@@ -17339,16 +17339,7 @@
      "value": 61,
      "baselineValue": 58,
      "sheetValue": 53,
-     "projection": 17.7,
-     "projectionWeek": 15
-    },
-    {
-     "name": "James Cook III",
-     "pos": "RB",
-     "value": 59,
-     "baselineValue": 61,
-     "sheetValue": 60,
-     "projection": 17.25,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -17357,16 +17348,25 @@
      "value": 58,
      "baselineValue": 60,
      "sheetValue": 61,
-     "projection": 17.04,
+     "projection": 16.84,
+     "projectionWeek": 15
+    },
+    {
+     "name": "James Cook III",
+     "pos": "RB",
+     "value": 58,
+     "baselineValue": 60,
+     "sheetValue": 60,
+     "projection": 17.09,
      "projectionWeek": 15
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 54,
-     "baselineValue": 52,
+     "value": 53,
+     "baselineValue": 51,
      "sheetValue": 47,
-     "projection": 17.08,
+     "projection": 16.99,
      "projectionWeek": 15
     },
     {
@@ -17375,7 +17375,7 @@
      "value": 53,
      "baselineValue": 50,
      "sheetValue": 60,
-     "projection": 14.33,
+     "projection": 14.43,
      "projectionWeek": 15
     },
     {
@@ -17384,7 +17384,7 @@
      "value": 49,
      "baselineValue": 49,
      "sheetValue": 47,
-     "projection": 16.57,
+     "projection": 16.43,
      "projectionWeek": 15
     },
     {
@@ -17393,7 +17393,7 @@
      "value": 44,
      "baselineValue": 41.714285714285715,
      "sheetValue": 30,
-     "projection": 12.91,
+     "projection": 12.89,
      "projectionWeek": 15
     },
     {
@@ -17402,7 +17402,7 @@
      "value": 40,
      "baselineValue": 44,
      "sheetValue": 55,
-     "projection": 12.45,
+     "projection": 12.35,
      "projectionWeek": 15
     },
     {
@@ -17411,7 +17411,7 @@
      "value": 39,
      "baselineValue": 42.75714285714286,
      "sheetValue": 36,
-     "projection": 25.36,
+     "projection": 25.21,
      "projectionWeek": 15
     },
     {
@@ -17420,7 +17420,7 @@
      "value": 38,
      "baselineValue": 42,
      "sheetValue": 55,
-     "projection": 12.21,
+     "projection": 12.24,
      "projectionWeek": 15
     },
     {
@@ -17438,7 +17438,7 @@
      "value": 36,
      "baselineValue": 36,
      "sheetValue": 37,
-     "projection": 13.76,
+     "projection": 13.74,
      "projectionWeek": 15
     },
     {
@@ -17483,7 +17483,7 @@
      "value": 32,
      "baselineValue": 36,
      "sheetValue": 3,
-     "projection": 19.01,
+     "projection": 18.93,
      "projectionWeek": 15
     },
     {
@@ -17501,7 +17501,7 @@
      "value": 29,
      "baselineValue": 30,
      "sheetValue": 36,
-     "projection": 11.78,
+     "projection": 11.76,
      "projectionWeek": 15
     },
     {
@@ -17510,7 +17510,7 @@
      "value": 29,
      "baselineValue": 30,
      "sheetValue": 34,
-     "projection": 12.35,
+     "projection": 12.34,
      "projectionWeek": 15
     },
     {
@@ -17528,7 +17528,7 @@
      "value": 28,
      "baselineValue": 29.2,
      "sheetValue": 25,
-     "projection": 13.51,
+     "projection": 13.54,
      "projectionWeek": 15
     },
     {
@@ -17543,10 +17543,10 @@
     {
      "name": "Zay Flowers",
      "pos": "WR",
-     "value": 27,
-     "baselineValue": 28,
+     "value": 26,
+     "baselineValue": 27,
      "sheetValue": 25,
-     "projection": 13.6,
+     "projection": 13.52,
      "projectionWeek": 15
     },
     {
@@ -17555,7 +17555,7 @@
      "value": 25,
      "baselineValue": 29.2,
      "sheetValue": 13,
-     "projection": 11.21,
+     "projection": 11.25,
      "projectionWeek": 15
     },
     {
@@ -17564,7 +17564,7 @@
      "value": 25,
      "baselineValue": 29.2,
      "sheetValue": 2,
-     "projection": 18.5,
+     "projection": 18.49,
      "projectionWeek": 15
     },
     {
@@ -17573,7 +17573,7 @@
      "value": 25,
      "baselineValue": 26,
      "sheetValue": 12,
-     "projection": 15.03,
+     "projection": 15.06,
      "projectionWeek": 15
     },
     {
@@ -17582,16 +17582,7 @@
      "value": 24,
      "baselineValue": 25,
      "sheetValue": 5,
-     "projection": 15.63,
-     "projectionWeek": 15
-    },
-    {
-     "name": "D'Andre Swift",
-     "pos": "RB",
-     "value": 23,
-     "baselineValue": 28,
-     "sheetValue": 36,
-     "projection": 12.16,
+     "projection": 15.72,
      "projectionWeek": 15
     },
     {
@@ -17600,7 +17591,7 @@
      "value": 23,
      "baselineValue": 23.985714285714284,
      "sheetValue": 3,
-     "projection": 8.69,
+     "projection": 8.62,
      "projectionWeek": 15
     },
     {
@@ -17613,6 +17604,15 @@
      "projectionWeek": 15
     },
     {
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "value": 22,
+     "baselineValue": 27,
+     "sheetValue": 36,
+     "projection": 11.95,
+     "projectionWeek": 15
+    },
+    {
      "name": "Breece Hall",
      "pos": "RB",
      "value": 21,
@@ -17622,21 +17622,21 @@
      "projectionWeek": 15
     },
     {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "value": 21,
+     "baselineValue": 26,
+     "sheetValue": 8,
+     "projection": 15.83,
+     "projectionWeek": 15
+    },
+    {
      "name": "Bucky Irving",
      "pos": "RB",
      "value": 20,
      "baselineValue": 25,
      "sheetValue": 18,
      "projection": 13.29,
-     "projectionWeek": 15
-    },
-    {
-     "name": "Josh Jacobs",
-     "pos": "RB",
-     "value": 20,
-     "baselineValue": 25,
-     "sheetValue": 8,
-     "projection": 15.73,
      "projectionWeek": 15
     },
     {
@@ -17663,7 +17663,7 @@
      "value": 19,
      "baselineValue": 20,
      "sheetValue": 10,
-     "projection": 12.86,
+     "projection": 12.74,
      "projectionWeek": 15
     },
     {
@@ -17672,7 +17672,7 @@
      "value": 19,
      "baselineValue": 20,
      "sheetValue": 7,
-     "projection": 14.02,
+     "projection": 14.01,
      "projectionWeek": 15
     },
     {
@@ -17690,7 +17690,7 @@
      "value": 18,
      "baselineValue": 23,
      "sheetValue": 36,
-     "projection": 10.27,
+     "projection": 10.38,
      "projectionWeek": 15
     },
     {
@@ -17735,7 +17735,7 @@
      "value": 14,
      "baselineValue": 19,
      "sheetValue": 30,
-     "projection": 9.85,
+     "projection": 9.78,
      "projectionWeek": 15
     },
     {
@@ -17753,7 +17753,7 @@
      "value": 14,
      "baselineValue": 15,
      "sheetValue": 24,
-     "projection": 8.65,
+     "projection": 8.54,
      "projectionWeek": 15
     },
     {
@@ -17789,7 +17789,7 @@
      "value": 12,
      "baselineValue": 13,
      "sheetValue": 10,
-     "projection": 11.41,
+     "projection": 11.32,
      "projectionWeek": 15
     },
     {
@@ -17807,7 +17807,7 @@
      "value": 10,
      "baselineValue": 14.6,
      "sheetValue": 6,
-     "projection": 17.39,
+     "projection": 17.42,
      "projectionWeek": 15
     },
     {
@@ -17825,7 +17825,7 @@
      "value": 10,
      "baselineValue": 11,
      "sheetValue": 17,
-     "projection": 8.97,
+     "projection": 8.89,
      "projectionWeek": 15
     },
     {
@@ -17834,7 +17834,7 @@
      "value": 9,
      "baselineValue": 13,
      "sheetValue": 18,
-     "projection": 9.14,
+     "projection": 9.15,
      "projectionWeek": 15
     },
     {
@@ -17852,7 +17852,7 @@
      "value": 9,
      "baselineValue": 10,
      "sheetValue": 16,
-     "projection": 8.06,
+     "projection": 7.99,
      "projectionWeek": 15
     },
     {
@@ -17897,7 +17897,7 @@
      "value": 7,
      "baselineValue": 8,
      "sheetValue": 7,
-     "projection": 10.54,
+     "projection": 10.5,
      "projectionWeek": 15
     },
     {
@@ -17915,7 +17915,7 @@
      "value": 6,
      "baselineValue": 10,
      "sheetValue": 15,
-     "projection": 9.35,
+     "projection": 9.36,
      "projectionWeek": 15
     },
     {
@@ -17933,7 +17933,7 @@
      "value": 6,
      "baselineValue": 10,
      "sheetValue": 10,
-     "projection": 9.71,
+     "projection": 9.73,
      "projectionWeek": 15
     },
     {
@@ -17987,7 +17987,7 @@
      "value": 4,
      "baselineValue": 7,
      "sheetValue": 9,
-     "projection": 8.52,
+     "projection": 8.59,
      "projectionWeek": 15
     },
     {
@@ -18023,7 +18023,7 @@
      "value": 3,
      "baselineValue": 6,
      "sheetValue": 4,
-     "projection": 9.42,
+     "projection": 9.5,
      "projectionWeek": 15
     },
     {
@@ -18032,7 +18032,7 @@
      "value": 3,
      "baselineValue": 6,
      "sheetValue": 8,
-     "projection": 17.84,
+     "projection": 17.75,
      "projectionWeek": 15
     },
     {
@@ -18059,7 +18059,7 @@
      "value": 1,
      "baselineValue": 4,
      "sheetValue": 6,
-     "projection": 7.49,
+     "projection": 7.28,
      "projectionWeek": 15
     },
     {
@@ -18095,7 +18095,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 2,
-     "projection": 9.09,
+     "projection": 9.07,
      "projectionWeek": 15
     },
     {
@@ -18140,7 +18140,7 @@
      "value": 1,
      "baselineValue": 3,
      "sheetValue": 4,
-     "projection": 6.55,
+     "projection": 6.58,
      "projectionWeek": 15
     },
     {
@@ -18176,7 +18176,7 @@
      "value": 1,
      "baselineValue": 4,
      "sheetValue": 3,
-     "projection": 17.9,
+     "projection": 17.81,
      "projectionWeek": 15
     },
     {
@@ -18340,17 +18340,17 @@
   },
   "James Cook III": {
    "pos": "RB",
-   "baselineValue": 61,
+   "baselineValue": 60,
    "values": {
-    "Standard_8": 57,
-    "Standard_10": 60,
-    "Standard_12": 63,
-    "HalfPPR_8": 56,
+    "Standard_8": 56,
+    "Standard_10": 59,
+    "Standard_12": 62,
+    "HalfPPR_8": 55,
     "HalfPPR_10": 58,
-    "HalfPPR_12": 61,
+    "HalfPPR_12": 60,
     "FullPPR_8": 54,
-    "FullPPR_10": 57,
-    "FullPPR_12": 59
+    "FullPPR_10": 56,
+    "FullPPR_12": 58
    },
    "sheetValue": 60
   },
@@ -18452,17 +18452,17 @@
   },
   "CeeDee Lamb": {
    "pos": "WR",
-   "baselineValue": 52,
+   "baselineValue": 51,
    "values": {
-    "Standard_8": 46,
-    "Standard_10": 47,
-    "Standard_12": 47,
+    "Standard_8": 45,
+    "Standard_10": 46,
+    "Standard_12": 46,
     "HalfPPR_8": 48,
-    "HalfPPR_10": 50,
-    "HalfPPR_12": 51,
-    "FullPPR_8": 51,
-    "FullPPR_10": 53,
-    "FullPPR_12": 54
+    "HalfPPR_10": 49,
+    "HalfPPR_12": 50,
+    "FullPPR_8": 50,
+    "FullPPR_10": 52,
+    "FullPPR_12": 53
    },
    "sheetValue": 47
   },
@@ -18580,17 +18580,17 @@
   },
   "D'Andre Swift": {
    "pos": "RB",
-   "baselineValue": 28,
+   "baselineValue": 27,
    "values": {
-    "Standard_8": 30,
-    "Standard_10": 28,
-    "Standard_12": 27,
-    "HalfPPR_8": 28,
-    "HalfPPR_10": 27,
-    "HalfPPR_12": 25,
-    "FullPPR_8": 27,
-    "FullPPR_10": 25,
-    "FullPPR_12": 23
+    "Standard_8": 29,
+    "Standard_10": 27,
+    "Standard_12": 25,
+    "HalfPPR_8": 27,
+    "HalfPPR_10": 26,
+    "HalfPPR_12": 24,
+    "FullPPR_8": 26,
+    "FullPPR_10": 24,
+    "FullPPR_12": 22
    },
    "sheetValue": 36
   },
@@ -18756,17 +18756,17 @@
   },
   "Zay Flowers": {
    "pos": "WR",
-   "baselineValue": 28,
+   "baselineValue": 27,
    "values": {
-    "Standard_8": 27,
-    "Standard_10": 25,
-    "Standard_12": 23,
-    "HalfPPR_8": 28,
-    "HalfPPR_10": 27,
-    "HalfPPR_12": 25,
-    "FullPPR_8": 30,
+    "Standard_8": 26,
+    "Standard_10": 24,
+    "Standard_12": 22,
+    "HalfPPR_8": 27,
+    "HalfPPR_10": 26,
+    "HalfPPR_12": 24,
+    "FullPPR_8": 29,
     "FullPPR_10": 28,
-    "FullPPR_12": 27
+    "FullPPR_12": 26
    },
    "sheetValue": 25
   },
@@ -19252,17 +19252,17 @@
   },
   "Josh Jacobs": {
    "pos": "RB",
-   "baselineValue": 25,
+   "baselineValue": 26,
    "values": {
-    "Standard_8": 27,
-    "Standard_10": 25,
-    "Standard_12": 23,
+    "Standard_8": 28,
+    "Standard_10": 26,
+    "Standard_12": 24,
     "HalfPPR_8": 26,
-    "HalfPPR_10": 24,
-    "HalfPPR_12": 22,
-    "FullPPR_8": 24,
-    "FullPPR_10": 22,
-    "FullPPR_12": 20
+    "HalfPPR_10": 25,
+    "HalfPPR_12": 23,
+    "FullPPR_8": 25,
+    "FullPPR_10": 23,
+    "FullPPR_12": 21
    },
    "sheetValue": 8
   },
