@@ -141,7 +141,7 @@ jobs:
         tmp="${RUNNER_TEMP:-/tmp}/props.ndjson"
 
         # 1. Event IDs for the current slate (update this list each week).
-        event_ids="21959:21960:21961:21962:21963:21964:21965:21966:21967:21968:21969:21970:21971:21972:21973:21974"
+        event_ids="21975:21976:21977:21978:22023:22022:21979:21980:21981:21982:22020:22021:21983:21984:22024:22025"
         echo "Event IDs: ${event_ids}"
 
         base="https://api.bettingpros.com/v3/props?limit=200&sport=NFL&market_id=${markets}&event_id=${event_ids}&ev_threshold=false&include_selections=false&include_markets=true&include_counts=true"
