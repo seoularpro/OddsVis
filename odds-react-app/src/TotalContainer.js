@@ -30,7 +30,7 @@ function TotalContainer() {
   const [allMap, setAllMap] = useState(new Map());
   const [recentMap, setRecentMap] = useState(new Map());
   const [selectedMode, setSelectedMode] = useState(0);
-  const [selectedWeek, setSelectedWeek] = useState(16);
+  const [selectedWeek, setSelectedWeek] = useState(17);
   const [selectedYear, setSelectedYear] = useState(2026);
   const [selectedTheme, setSelectedTheme] = useState(1);
   const [playerMissingList, setPlayerMissingList] = useState([]);
@@ -999,7 +999,7 @@ function TotalContainer() {
                 } else {
                   // 2026 is in progress: clamp to its latest active week.
                   // Bump this alongside the week options below each week.
-                  const maxWeek = parseInt(e.target.value) == 2026 ? 16 : 1;
+                  const maxWeek = parseInt(e.target.value) == 2026 ? 17 : 1;
                   if (selectedWeek > maxWeek) {
                     setSelectedWeek(maxWeek);
                     const selectElement = document.getElementById("weekSelect");
@@ -1030,7 +1030,7 @@ function TotalContainer() {
               <option disabled={selectedYear == 2025 || selectedYear == 2026} value="18">
                 Week 18
               </option>
-              <option disabled={selectedYear == 2026} value="17">
+              <option value="17">
                 Week 17
               </option>
               <option value="16">Week 16</option>
