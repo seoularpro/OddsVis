@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T08:22:33Z",
+ "generatedAt": "2027-01-02T15:44:12Z",
  "key": "FullPPR_8",
  "scoring": "FullPPR",
  "scoringLabel": "Full PPR",
@@ -129,7 +129,7 @@
    ""
   ],
   [
-   52,
+   51,
    "",
    "",
    "Amon-Ra St. Brown",
@@ -190,16 +190,6 @@
   ],
   [
    39,
-   "Javonte Williams",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  [
-   39,
    "Chase Brown",
    "",
    "",
@@ -230,9 +220,29 @@
   ],
   [
    38,
+   "Javonte Williams",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   38,
    "",
    "",
    "A.J. Brown",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   37,
+   "",
+   "",
+   "Malik Nabers",
    "",
    "",
    "",
@@ -253,16 +263,6 @@
    "Saquon Barkley",
    "",
    "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  [
-   36,
-   "",
-   "",
-   "Malik Nabers",
    "",
    "",
    "",
@@ -409,7 +409,7 @@
    ""
   ],
   [
-   23,
+   24,
    "Rhamondre Stevenson",
    "",
    "",
@@ -559,12 +559,12 @@
    ""
   ],
   [
-   17,
+   16,
+   "Jaylen Warren",
    "",
    "",
    "",
    "",
-   "Isaiah Likely",
    "",
    ""
   ],
@@ -610,16 +610,6 @@
   ],
   [
    15,
-   "Jaylen Warren",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  [
-   15,
    "",
    "",
    "Mike Evans",
@@ -640,7 +630,7 @@
   ],
   [
    14,
-   "Quinshon Judkins",
+   "Cam Skattebo",
    "",
    "",
    "",
@@ -661,16 +651,6 @@
   [
    13,
    "MarShawn Lloyd",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ],
-  [
-   13,
-   "Cam Skattebo",
    "",
    "",
    "",
@@ -715,6 +695,26 @@
    "",
    "",
    "Tyler Warren",
+   "",
+   ""
+  ],
+  [
+   12,
+   "Quinshon Judkins",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   12,
+   "",
+   "",
+   "",
+   "",
+   "Isaiah Likely",
    "",
    ""
   ],
@@ -1076,7 +1076,7 @@
    "value": 68,
    "baselineValue": 73,
    "sheetValue": 70,
-   "projection": 19.49,
+   "projection": 19.48,
    "projectionWeek": 17
   },
   {
@@ -1085,7 +1085,7 @@
    "value": 65,
    "baselineValue": 68,
    "sheetValue": 60,
-   "projection": 19.94,
+   "projection": 19.88,
    "projectionWeek": 17
   },
   {
@@ -1130,7 +1130,7 @@
    "value": 60,
    "baselineValue": 66,
    "sheetValue": 55,
-   "projection": 20.96,
+   "projection": 20.78,
    "projectionWeek": 17
   },
   {
@@ -1139,7 +1139,7 @@
    "value": 59,
    "baselineValue": 64.65714285714286,
    "sheetValue": 60,
-   "projection": 17.94,
+   "projection": 17.92,
    "projectionWeek": 17
   },
   {
@@ -1163,10 +1163,10 @@
   {
    "name": "Amon-Ra St. Brown",
    "pos": "WR",
-   "value": 52,
-   "baselineValue": 52,
+   "value": 51,
+   "baselineValue": 51,
    "sheetValue": 60,
-   "projection": 14.2,
+   "projection": 14.01,
    "projectionWeek": 17
   },
   {
@@ -1211,16 +1211,7 @@
    "value": 43,
    "baselineValue": 41.714285714285715,
    "sheetValue": 30,
-   "projection": 12.14,
-   "projectionWeek": 17
-  },
-  {
-   "name": "Javonte Williams",
-   "pos": "RB",
-   "value": 39,
-   "baselineValue": 40,
-   "sheetValue": 40,
-   "projection": 13.75,
+   "projection": 12.08,
    "projectionWeek": 17
   },
   {
@@ -1247,7 +1238,16 @@
    "value": 39,
    "baselineValue": 42.75714285714286,
    "sheetValue": 36,
-   "projection": 22.74,
+   "projection": 22.61,
+   "projectionWeek": 17
+  },
+  {
+   "name": "Javonte Williams",
+   "pos": "RB",
+   "value": 38,
+   "baselineValue": 39,
+   "sheetValue": 40,
+   "projection": 13.75,
    "projectionWeek": 17
   },
   {
@@ -1260,12 +1260,21 @@
    "projectionWeek": null
   },
   {
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "value": 37,
+   "baselineValue": 36,
+   "sheetValue": 30,
+   "projection": 14.19,
+   "projectionWeek": 17
+  },
+  {
    "name": "Brock Bowers",
    "pos": "TE",
    "value": 37,
    "baselineValue": 36.5,
    "sheetValue": 37,
-   "projection": 16.39,
+   "projection": 16.37,
    "projectionWeek": 17
   },
   {
@@ -1278,21 +1287,12 @@
    "projectionWeek": null
   },
   {
-   "name": "Malik Nabers",
-   "pos": "WR",
-   "value": 36,
-   "baselineValue": 35,
-   "sheetValue": 30,
-   "projection": 14.19,
-   "projectionWeek": 17
-  },
-  {
    "name": "Drake London",
    "pos": "WR",
    "value": 35,
    "baselineValue": 33,
    "sheetValue": 37,
-   "projection": 12.68,
+   "projection": 12.61,
    "projectionWeek": 17
   },
   {
@@ -1310,7 +1310,7 @@
    "value": 32,
    "baselineValue": 29.2,
    "sheetValue": 13,
-   "projection": 12.41,
+   "projection": 12.55,
    "projectionWeek": 17
   },
   {
@@ -1355,7 +1355,7 @@
    "value": 30,
    "baselineValue": 29.2,
    "sheetValue": 2,
-   "projection": 15.32,
+   "projection": 15.29,
    "projectionWeek": 17
   },
   {
@@ -1364,7 +1364,7 @@
    "value": 27,
    "baselineValue": 29.2,
    "sheetValue": 13,
-   "projection": 11.12,
+   "projection": 11.04,
    "projectionWeek": 17
   },
   {
@@ -1373,7 +1373,7 @@
    "value": 27,
    "baselineValue": 23.985714285714284,
    "sheetValue": 3,
-   "projection": 9.26,
+   "projection": 9.13,
    "projectionWeek": 17
   },
   {
@@ -1391,7 +1391,7 @@
    "value": 25,
    "baselineValue": 24,
    "sheetValue": 30,
-   "projection": 11.17,
+   "projection": 11.18,
    "projectionWeek": 17
   },
   {
@@ -1409,16 +1409,16 @@
    "value": 24,
    "baselineValue": 22,
    "sheetValue": 37,
-   "projection": 8.57,
+   "projection": 8.52,
    "projectionWeek": 17
   },
   {
    "name": "Rhamondre Stevenson",
    "pos": "RB",
-   "value": 23,
-   "baselineValue": 20,
+   "value": 24,
+   "baselineValue": 21,
    "sheetValue": 7,
-   "projection": 13.64,
+   "projection": 13.76,
    "projectionWeek": 17
   },
   {
@@ -1427,7 +1427,7 @@
    "value": 23,
    "baselineValue": 23.985714285714284,
    "sheetValue": 2,
-   "projection": 12.27,
+   "projection": 12.32,
    "projectionWeek": 17
   },
   {
@@ -1445,7 +1445,7 @@
    "value": 22,
    "baselineValue": 19,
    "sheetValue": 12,
-   "projection": 12.66,
+   "projection": 12.68,
    "projectionWeek": 17
   },
   {
@@ -1481,7 +1481,7 @@
    "value": 20,
    "baselineValue": 21,
    "sheetValue": 36,
-   "projection": 8.5,
+   "projection": 8.48,
    "projectionWeek": 17
   },
   {
@@ -1499,7 +1499,7 @@
    "value": 20,
    "baselineValue": 16,
    "sheetValue": 23,
-   "projection": 9.61,
+   "projection": 9.56,
    "projectionWeek": 17
   },
   {
@@ -1508,7 +1508,7 @@
    "value": 18,
    "baselineValue": 19,
    "sheetValue": 8,
-   "projection": 12.61,
+   "projection": 12.6,
    "projectionWeek": 17
   },
   {
@@ -1517,7 +1517,7 @@
    "value": 18,
    "baselineValue": 18.771428571428572,
    "sheetValue": 44,
-   "projection": 9.91,
+   "projection": 10.07,
    "projectionWeek": 17
   },
   {
@@ -1526,7 +1526,7 @@
    "value": 18,
    "baselineValue": 19,
    "sheetValue": 23,
-   "projection": 10.14,
+   "projection": 10.12,
    "projectionWeek": 17
   },
   {
@@ -1544,16 +1544,16 @@
    "value": 17,
    "baselineValue": 14,
    "sheetValue": 5,
-   "projection": 12.23,
+   "projection": 12.33,
    "projectionWeek": 17
   },
   {
-   "name": "Isaiah Likely",
-   "pos": "TE",
-   "value": 17,
-   "baselineValue": 18,
+   "name": "Jaylen Warren",
+   "pos": "RB",
+   "value": 16,
+   "baselineValue": 12,
    "sheetValue": 10,
-   "projection": 12.3,
+   "projection": 11.05,
    "projectionWeek": 17
   },
   {
@@ -1589,16 +1589,7 @@
    "value": 15,
    "baselineValue": 11,
    "sheetValue": 17,
-   "projection": 9.31,
-   "projectionWeek": 17
-  },
-  {
-   "name": "Jaylen Warren",
-   "pos": "RB",
-   "value": 15,
-   "baselineValue": 11,
-   "sheetValue": 10,
-   "projection": 11.05,
+   "projection": 9.22,
    "projectionWeek": 17
   },
   {
@@ -1616,16 +1607,16 @@
    "value": 14,
    "baselineValue": 14.6,
    "sheetValue": 6,
-   "projection": 14.6,
+   "projection": 14.51,
    "projectionWeek": 17
   },
   {
-   "name": "Quinshon Judkins",
+   "name": "Cam Skattebo",
    "pos": "RB",
    "value": 14,
    "baselineValue": 12,
-   "sheetValue": 14,
-   "projection": 10,
+   "sheetValue": 15,
+   "projection": 10.05,
    "projectionWeek": 17
   },
   {
@@ -1647,21 +1638,12 @@
    "projectionWeek": null
   },
   {
-   "name": "Cam Skattebo",
-   "pos": "RB",
-   "value": 13,
-   "baselineValue": 11,
-   "sheetValue": 15,
-   "projection": 9.75,
-   "projectionWeek": 17
-  },
-  {
    "name": "Luther Burden III",
    "pos": "WR",
    "value": 13,
    "baselineValue": 10,
    "sheetValue": 10,
-   "projection": 9.75,
+   "projection": 9.74,
    "projectionWeek": 17
   },
   {
@@ -1679,7 +1661,7 @@
    "value": 13,
    "baselineValue": 14,
    "sheetValue": 17,
-   "projection": 10.33,
+   "projection": 10.32,
    "projectionWeek": 17
   },
   {
@@ -1688,7 +1670,25 @@
    "value": 13,
    "baselineValue": 10,
    "sheetValue": 16,
-   "projection": 8.52,
+   "projection": 8.56,
+   "projectionWeek": 17
+  },
+  {
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "value": 12,
+   "baselineValue": 10,
+   "sheetValue": 14,
+   "projection": 10.02,
+   "projectionWeek": 17
+  },
+  {
+   "name": "Isaiah Likely",
+   "pos": "TE",
+   "value": 12,
+   "baselineValue": 13,
+   "sheetValue": 10,
+   "projection": 12.3,
    "projectionWeek": 17
   },
   {
@@ -1724,7 +1724,7 @@
    "value": 10,
    "baselineValue": 10.428571428571429,
    "sheetValue": 4,
-   "projection": 5.86,
+   "projection": 5.95,
    "projectionWeek": 17
   },
   {
@@ -1733,7 +1733,7 @@
    "value": 10,
    "baselineValue": 11,
    "sheetValue": 18,
-   "projection": 7.32,
+   "projection": 7.29,
    "projectionWeek": 17
   },
   {
@@ -1778,7 +1778,7 @@
    "value": 7,
    "baselineValue": 4,
    "sheetValue": 4,
-   "projection": 8.19,
+   "projection": 8.12,
    "projectionWeek": 17
   },
   {
@@ -1832,7 +1832,7 @@
    "value": 5,
    "baselineValue": 6,
    "sheetValue": 3,
-   "projection": 19.78,
+   "projection": 19.79,
    "projectionWeek": 17
   },
   {
@@ -1850,7 +1850,7 @@
    "value": 4,
    "baselineValue": 5,
    "sheetValue": 4,
-   "projection": 9.89,
+   "projection": 9.91,
    "projectionWeek": 17
   },
   {
@@ -1886,7 +1886,7 @@
    "value": 2,
    "baselineValue": 3,
    "sheetValue": 4,
-   "projection": 7.21,
+   "projection": 7.23,
    "projectionWeek": 17
   },
   {
@@ -1895,16 +1895,16 @@
    "value": 2,
    "baselineValue": 3,
    "sheetValue": 3,
-   "projection": 8.48,
+   "projection": 8.56,
    "projectionWeek": 17
   },
   {
    "name": "Woody Marks",
    "pos": "RB",
    "value": 2,
-   "baselineValue": 2,
+   "baselineValue": 3,
    "sheetValue": 2,
-   "projection": 9.22,
+   "projection": 9.16,
    "projectionWeek": 17
   },
   {
@@ -1931,7 +1931,7 @@
    "value": 2,
    "baselineValue": 4,
    "sheetValue": 5,
-   "projection": 7.78,
+   "projection": 7.72,
    "projectionWeek": 17
   },
   {
@@ -1958,7 +1958,7 @@
    "value": 2,
    "baselineValue": 4,
    "sheetValue": 4,
-   "projection": 8.15,
+   "projection": 8.06,
    "projectionWeek": 17
   },
   {
@@ -1985,7 +1985,7 @@
    "value": 2,
    "baselineValue": 3,
    "sheetValue": 4,
-   "projection": 15.68,
+   "projection": 15.64,
    "projectionWeek": 17
   },
   {
@@ -1994,7 +1994,7 @@
    "value": 2,
    "baselineValue": 3,
    "sheetValue": 4,
-   "projection": 16.47,
+   "projection": 16.4,
    "projectionWeek": 17
   },
   {
